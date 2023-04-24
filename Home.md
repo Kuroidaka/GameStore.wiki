@@ -1,6 +1,4 @@
 Welcome to the GameStore wiki!
-I would be delighted to assist you in crafting an even more detailed and compelling description of your project.
-
 Introducing our new game rental store, a haven for avid gamers looking to rent their favorite video games for PlayStation 4, PlayStation 5, Xbox, and more. Our store boasts a vast selection of games, spanning numerous genres and platforms, ensuring that there is something for every gaming enthusiast.
 
 We pride ourselves on offering two primary account types, the admin account, and the customer account. Our admin account provides users with the ability to manage revenue, game list status, create new customer accounts, and generate new order bookings for renting games. Meanwhile, our customer account is perfect for individuals interested in utilizing our landing page to rent games with ease.
