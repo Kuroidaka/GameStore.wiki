@@ -34,4 +34,13 @@ having two main section
 
 Description: having the validation for each input field, make sure user complete all of them, validation for the password and password confirmation, show error validate for user exited when registering, and error response when account do not exit or password incorrect when admin login
 
+
+Game management : 
+<img width="1460" alt="image" src="https://user-images.githubusercontent.com/75541791/236751241-407918df-ebd0-4ec2-b0ac-1546f9ae454a.png">
+
+Description: getting the game data from DB, allow admin to manage on game from the database 
+- Import, export new game
+- Delete game 
+- Edit game
+-
 _Still investigating_
