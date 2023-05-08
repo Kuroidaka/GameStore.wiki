@@ -1,28 +1,28 @@
 # As an Admin, I want to be able to:
 
-Create, read, update, and delete games from the Games table
-View and manage all user accounts in the Users table, including updating subscription status, deleting accounts, and resetting passwords
-View and manage all pending reviews in the Reviews table, including approving or rejecting them
-Create and manage discount codes in the Discounts table, including setting expiration dates and discount amounts
-View and manage all rental bookings in the QueueBookings table, including updating the queue status and discount applied
-View and manage all rental orders in the Rentals table, including updating rental start and end dates
-View and manage all orders in the Orders table, including updating the order status and total price
-View and manage all payment methods in the PaymentMethods table, including adding or removing payment methods for users and updating payment details
-View and generate reports on game sales, user activity, and revenue.
+* Create, read, update, and delete games from the Games table
+* View and manage all user accounts in the Users table, including updating subscription status, deleting accounts, and resetting passwords
+* View and manage all pending reviews in the Reviews table, including approving or rejecting them
+* Create and manage discount codes in the Discounts table, including setting expiration dates and discount amounts
+* View and manage all rental bookings in the QueueBookings table, including updating the queue status and discount applied
+* View and manage all rental orders in the Rentals table, including updating rental start and end dates
+* View and manage all orders in the Orders table, including updating the order status and total price
+* View and manage all payment methods in the PaymentMethods table, including adding or removing payment methods for users and updating payment details
+* View and generate reports on game sales, user activity, and revenue.
 
 
 # As a user of the GameStore application, I want to be able to:
 
-Create an account with a unique username, password, and email address, and optionally provide my phone number.
-View my profile, which displays my total points earned from various activities within the app and my current subscription status.
-Browse the available games, sorted by release date, rating, or price, and filter them by genre or platform.
-View the details of a specific game, including its description, release date, developer, rating, price, and platform compatibility.
-Rent a game by selecting its start and end dates and adding it to my rental cart, which displays the total cost and allows me to review and confirm the rental before submitting the order.
-Add a game to my wishlist to keep track of games I'm interested in but not ready to rent yet.
-Write a review for a game I have rented, including a rating and written feedback, and see the status of my review as pending, approved, or rejected.
-Apply a discount code to my rental or purchase order to receive a percentage off the total cost.
-Place an order for a game by adding it to my shopping cart, selecting a payment method, and reviewing and confirming the order before submitting it.
-View my order history and the status of each order, including processing, shipped, delivered, or canceled.
-Update my payment method information or add a new payment method for future orders.
-View my rental history and the status of each rental, including active, expired, or returned.
-Join or cancel my subscription to receive regular discounts and promotions on games.
+* Create an account with a unique username, password, and email address, and optionally provide my phone number.
+* View my profile, which displays my total points earned from various activities within the app and my current subscription status.
+* Browse the available games, sorted by release date, rating, or price, and filter them by genre or platform.
+* View the details of a specific game, including its description, release date, developer, rating, price, and platform compatibility.
+* Rent a game by selecting its start and end dates and adding it to my rental cart, which displays the total cost and allows me to review and confirm the rental before submitting the order.
+* Add a game to my wishlist to keep track of games I'm interested in but not ready to rent yet.
+* Write a review for a game I have rented, including a rating and written feedback, and see the status of my review as pending, approved, or rejected.
+* Apply a discount code to my rental or purchase order to receive a percentage off the total cost.
+* Place an order for a game by adding it to my shopping cart, selecting a payment method, and reviewing and confirming the order before submitting it.
+* View my order history and the status of each order, including processing, shipped, delivered, or canceled.
+* Update my payment method information or add a new payment method for future orders.
+* View my rental history and the status of each rental, including active, expired, or returned.
+* Join or cancel my subscription to receive regular discounts and promotions on games.
