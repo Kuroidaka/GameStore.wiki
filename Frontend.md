@@ -23,4 +23,15 @@ Settings and configuration: The admin should be able to configure various settin
 
 source: [Link](https://github.com/idaka123/GameStore)
 
+
+Feature: 
+
+Authentication page: 
+<img width="1196" alt="image" src="https://user-images.githubusercontent.com/75541791/236750756-999b874f-2a4d-47c3-a34a-141b017f979c.png">
+having two main section
+- Signin
+- Signup
+
+Description: having the validation for each input field, make sure user complete all of them, validation for the password and password confirmation, show error validate for user exited when registering, and error response when account do not exit or password incorrect when admin login
+
 _Still investigating_
