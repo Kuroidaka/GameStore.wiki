@@ -1,7 +1,10 @@
 # As an Admin, I want to be able to:
 
 1. **Authentication page:**
-<img width="1447" alt="image" src="https://user-images.githubusercontent.com/75541791/236760714-f14a1be1-ef42-4147-8c06-34b70798d2ef.png">
+- Login 
+<img width="823" alt="image" src="https://user-images.githubusercontent.com/75541791/236761178-206c5d18-24f1-4398-a512-e472f95bbeb1.png">
+- Register
+<img width="814" alt="image" src="https://user-images.githubusercontent.com/75541791/236761284-86c5ddc7-6d17-460b-81b0-9eb5b75d902b.png">
 
 
 * Create, read, update, and delete games from the Games table
