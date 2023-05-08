@@ -1,5 +1,5 @@
-Phạm Doãn Cảnh (21520642): Fullstack 
-Trần Thanh Sơn(2152557): DBA, Frontend
-Dương Huy Hoàng (21522087): Backend
-Nguyễn Vũ Hoàng Long (21522352): Frontend
+ * Phạm Doãn Cảnh (21520642): Fullstack 
+ * Trần Thanh Sơn(2152557): DBA, Frontend
+ * Dương Huy Hoàng (21522087): Backend
+ * Nguyễn Vũ Hoàng Long (21522352): Frontend
 
