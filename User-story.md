@@ -26,3 +26,12 @@
 * Update my payment method information or add a new payment method for future orders.
 * View my rental history and the status of each rental, including active, expired, or returned.
 * Join or cancel my subscription to receive regular discounts and promotions on games.
+* As a user, I can browse through the selection of available games on the platform.
+* I can search for specific games by name, developer, or genre.
+* I can select a game that I am interested in renting and see the details of the game, including its rating, price, and platform compatibility.
+* I can check if the game is currently available for rental by checking its rental status.
+* If the game is available, I can add it to my rental cart and proceed to checkout.(the process can be rent within half a day then come to the store and get it, the rent order can be decline when the time up) 
+* At checkout, I can select the rental period for the game and enter any applicable promo codes or discounts.
+* I can then provide my payment information and confirm the rental.
+* Once the rental is confirmed, I can access and play the game for the rental period selected.
+* When the rental period is over, the game will be automatically returned and removed from my rental library.
