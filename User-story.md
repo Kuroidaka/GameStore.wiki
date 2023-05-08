@@ -1,5 +1,9 @@
 # As an Admin, I want to be able to:
 
+1. **Authentication page:**
+<img width="1447" alt="image" src="https://user-images.githubusercontent.com/75541791/236760714-f14a1be1-ef42-4147-8c06-34b70798d2ef.png">
+
+
 * Create, read, update, and delete games from the Games table
 * View and manage all user accounts in the Users table, including updating subscription status, deleting accounts, and resetting passwords
 * View and manage all pending reviews in the Reviews table, including approving or rejecting them
