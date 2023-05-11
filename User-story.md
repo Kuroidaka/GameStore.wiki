@@ -50,3 +50,12 @@
 * I can then provide my payment information and confirm the rental.
 * Once the rental is confirmed, I can access and play the game for the rental period selected.
 * When the rental period is over, the game will be automatically returned and removed from my rental library.
+* I want to receive email notification when I finish my order on website
+* View games displayed in different format (grid, list) so I can choose the format that I like most
+* Search games based on keywords such as name, developer
+* Access "New Release" or "Recently added" section.
+* View the most purchased game in the website
+* Want to have a responsive website with low loading times and smooth navigation so that my browsing experience wont be bad.
+* Want to proceed to checkout from the shopping cart so that I can finish my purchase process
+* View a profile page so that I manage and update my personal information such as address, date of birth,...
+* Want to have a responsive support from the customer service team with existing problem
