@@ -1,0 +1,10 @@
+
+
+# As an admin user of the game store web app, I want to update the header layout and the UI for the menu popper. This will enhance the overall user experience and provide a more intuitive interface.
+
+##  Task 1: Update Header Layout
+### As an admin, I want to update the header layout of the web app to include a search box and avatar. I want to use the design provided in this link: [Core Dashboard Builder Customer Components](https://dribbble.com/shots/20267926-Core-Dashboard-Builder-Customer-Components). This will allow users to search for games and see their avatar for personalized identification.
+![](https://user-images.githubusercontent.com/91709267/236588874-d6085cfd-4c98-405b-8c08-e0684435816b.png)
+## Task 2: Update UI for Menu Popper
+### As an admin, I want to update the UI for the menu popper that appears when hovering over the avatar in the header. The menu should include the following options: Profile, Settings, Theme, and Sign Out. This will provide users with easy access to their profile information, settings, theme preferences, and the ability to sign out of the app.
+![](https://user-images.githubusercontent.com/91709267/236616002-6eaeb874-9d8e-4249-91de-7163ab144917.png)
