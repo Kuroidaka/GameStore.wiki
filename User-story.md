@@ -24,6 +24,7 @@
 * View and manage all orders in the Orders table, including updating the order status and total price
 * View and manage all payment methods in the PaymentMethods table, including adding or removing payment methods for users and updating payment details
 * View and generate reports on game sales, user activity, and revenue.
+* Add new category with details such name, developer, rating... to my website to make customers easier to search game.
 
 
 # As a user of the GameStore application, I want to be able to:
