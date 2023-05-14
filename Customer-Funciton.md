@@ -73,6 +73,72 @@
 
 * Display the discounted price and indicate the applied discount on the PDP
 
+# User Profile:
+
+### User Dashboard
+
+* Provide a personalized dashboard where users can access and manage their profile information and settings
+
+* Create a dashboard page that serves as the main entry point for the user's profile.
+
+* Design the dashboard layout to include various sections and options for managing user information and settings.
+
+### Profile Information:
+
+* Allow users to view and update their personal details such as name, email address, contact information, and profile picture:
+
+* Create a profile page where users can view their current profile information.
+
+* Include editable fields or forms to enable users to update their personal details.
+
+* Implement form validation to ensure the accuracy and completeness of the entered information.
+
+### Password Management:
+
+* Enable users to change their password and implement security measures like password strength validation:
+
+* Provide a password change form within the user profile settings.
+
+* Implement password strength validation to guide users in creating a secure password.
+
+* Verify the current password before allowing users to set a new password.
+
+### Verify the current password before allowing users to set a new password.
+
+* Provide options for users to customize their account preferences, such as language, notification settings, and communication preferences:
+
+* Create a preferences section within the user profile settings.
+
+* Create a preferences section within the user profile settings.
+
+* Store the selected preferences in the database and apply them throughout the user's experience.
+
+### Order History:
+
+* Display a list of past orders or rentals made by the user, including details such as order date, items rented, and order status:
+
+* Retrieve the user's order history from the database based on their account.
+
+* Design a page or section to present the order history information in a clear and organized manner.
+
+* Include filters or sorting options to allow users to search or navigate through their order history.
+
+* Implement links or buttons to view detailed order information, invoices, and receipts for each order.
+
+
+*
+
+*
+
+*
+
+*
+
+
+*
+
+*
+
 *
 
 *
@@ -80,4 +146,97 @@
 *
 
 *
+
+*
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
 
