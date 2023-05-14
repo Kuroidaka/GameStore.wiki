@@ -1,7 +1,7 @@
 # Admin
 The admin section of the game rental store provides various management functionalities for administrators.
 
-## Revenue Management
+##[Revenue Management](https://github.com/idaka123/GameStore/wiki/Content?model=text-davinci-002-render-sha#revenue-management)
 
 ## Game Management
 
