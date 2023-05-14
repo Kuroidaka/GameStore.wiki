@@ -5,3 +5,79 @@
 * Create a login form for existing users to access their accounts. The form should prompt users to enter their username/email and password. Implement the necessary logic to authenticate the user and grant access to their account upon successful login.
 
 * Implement password reset functionality by providing a "Forgot Password" link or button. When clicked, users should be prompted to enter their registered email address. Send a password reset email to the user with a unique link. Upon clicking the link, users should be directed to a password reset form where they can set a new password.
+
+# PDP (Product Detail Page):
+
+### Display
+
+* Display visually appealing images, videos, and descriptions on the PDP to attract customers. Use image and video embedding techniques to showcase the game's content.
+
+* Allow customers to review and rate the game by providing a review section or a rating system. Users should be able to submit their reviews and ratings, and they should be displayed on the PDP.
+
+* Show game variants (different platforms) and their availability. Display the available options and provide a way for users to select their preferred platform.
+
+* Provide detailed game images, allowing users to zoom in or view different angles. If available, embed the game trailer video for users to watch.
+
+### Booking 
+
+* Include a "Book now" button on the PDP to allow users to directly add the product to the cart. When clicked, the game should be added to the cart.
+
+* Allow users to select the game platform and specify quantities before adding to the cart.
+
+* Prompt the customer to select the desired rental duration (e.g., 3 days) upon clicking the "Book now" button.
+
+* Validate the availability of the game for the selected duration and display a confirmation message if the booking is successful.
+
+### Product Reviews and Ratings:
+
+* Display customer reviews and ratings for the product on the PDP. Show both the average rating and individual reviews.
+
+* Implement sorting options for reviews based on relevance, date, or helpfulness.
+
+* Allow users to submit their own reviews and ratings for the product.
+
+### Related Games and Recommendations:
+
+* Show related or recommended products based on the current game or user's browsing history. Implement algorithms or recommendation systems to generate relevant suggestions.
+
+### Social Sharing and Wishlist:
+
+* Include social media sharing buttons on the PDP to allow users to share the product with their friends or followers.
+
+* Allow users to add the game to their wishlists of favorite by click into the heart Icon on top of the game images
+
+
+### Loyalty Points:
+
+* Create a system to track and accumulate loyalty points for each rental made by the customer.
+
+* Display the customer's current loyalty points balance on the PDP.
+
+* Retrieve the loyalty points information from a database and render it dynamically on the PDP.
+
+### Loyalty Discounts:
+
+* Identify customers who qualify for loyalty discounts based on their accumulated points or membership status.
+
+* Calculate the discounted price for eligible customers on the PDP.
+
+* Highlight the applied discount and the resulting savings to encourage bookings.
+
+### Discount Code Application:
+
+* Provide an input field on the PDP where customers can enter a discount code.
+
+* Implement validation logic to verify the code's validity.
+
+* Apply the corresponding discount to the game rental price if the code is valid.
+
+* Display the discounted price and indicate the applied discount on the PDP
+
+*
+
+*
+
+*
+
+*
+
