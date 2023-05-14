@@ -14,4 +14,13 @@ As an admin, I want to update the UI for the menu popper that appears when hover
 ### Acceptance Criteria:
 * When hovering over the avatar, a menu should appear.
 * The menu should include the following options: Profile, Settings, Theme, Sign Out.
+> Profile: Direct to admin profile 
+
+> Settings: show the setting modal for user to change the admin display or some specific function
+
+> Theme: For toggle between light and dark mode 
+
+> Sign Out: Immediately clear token and log out the current account 
+
 * The UI for the menu popper should be updated based on the provided template.
+
