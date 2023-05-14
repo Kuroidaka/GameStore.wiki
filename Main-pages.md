@@ -9,9 +9,11 @@ The admin section of the game rental store provides various management functiona
 
 4. Admin Account Management
 
-5. Customer Account Management
+5. Order Booking 
 
-6. Notification Management
+6. Customer Account Management
+
+7. Notification Management
 
 # Customer 
 The customer section of the game rental store is dedicated to providing a seamless experience for customers.
