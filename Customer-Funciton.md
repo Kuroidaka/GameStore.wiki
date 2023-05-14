@@ -125,32 +125,33 @@
 
 * Implement links or buttons to view detailed order information, invoices, and receipts for each order.
 
+### Wishlist and Favorites:
 
-*
+* Enable users to create and manage wishlists or favorite lists for games or products they are interested in:
 
-*
+* Provide an interface within the user profile to create and manage wishlists or favorite lists.
 
-*
+* Implement functionality to add or remove items from the wishlist or favorites.
 
-*
+* Store the wishlist or favorites data in the database and associate it with the user's account.
 
+### Loyalty Points and Rewards:
 
-*
+* Display the user's loyalty points balance and transaction history:
 
-*
+* Retrieve the user's loyalty points balance and transaction history from the database.
 
-*
+* Design a section within the user profile to show the loyalty points balance.
 
-*
+* Implement a list or table to display the transaction history, including earned or redeemed points.
 
-*
+* Show information about available rewards or benefits based on loyalty points earned:
 
-*
+* Retrieve the available rewards or benefits from the database.
 
-*
+* Display the rewards or benefits that users can claim based on their accumulated loyalty points.
 
-
-*
+* Include details and instructions on how users can redeem their loyalty points for rewards or benefits.
 
 *
 
