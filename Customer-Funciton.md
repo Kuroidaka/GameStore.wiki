@@ -260,7 +260,58 @@
 * Pay attention to responsive design to ensure the homepage functions well on different devices and screen sizes.
 * Monitor user engagement and conversion rates to evaluate the effectiveness of the implemented elements and make adjustments as needed.
 
-*
+#Cart 
+
+### Cart Summary:
+* Display a summary of the games in the cart:
+* Retrieve the games added to the cart by the user.
+* Display the titles, cover images, rental duration, and pricing for each game.
+* Calculate and show the total number of games in the cart.
+* Calculate and display the subtotal cost of the rental based on the selected rental duration and pricing.
+
+### Modify Cart:
+* Allow users to modify the cart:
+* Implement options for users to adjust the rental duration for each game in the cart.
+* Update the total cost of the rental accordingly when the rental duration is modified.
+* Provide a "Remove" or "Delete" option for users to remove games from the cart.
+
+### Quantity Management:
+
+* Allow users to modify the quantity of games in the cart:
+* Implement buttons or input fields to increase or decrease the quantity of games.
+* Handle multiple copies of a game in the cart appropriately, considering availability and rental limitations.
+
+## Rental Duration:
+
+* Display the selected rental duration for each game in the cart:
+* Retrieve and display the rental duration selected by the user for each game in the cart.
+* Provide options for users to change the rental duration if allowed for the specific game.
+
+### Cart Subtotal and Total:
+* Show the subtotal cost for the games in the cart:
+* Calculate and display the subtotal cost for the games in the cart, taking into account the rental duration and pricing.
+
+### Promotions and Discounts:
+* Apply promotions and discounts automatically:
+* Implement the logic to apply any relevant promotions or discounts to the cart based on the items and their conditions.
+* Reflect the adjusted pricing in the cart, including the savings or discount amount applied.
+* Display any applicable taxes, fees, or additional costs to calculate the total cost of the rental.
+
+###  Continue Shopping:
+
+* Provide a "Continue Shopping" button:
+* Include a clearly visible and easily accessible button that allows users to return to the game catalog or browse other sections of the website.
+
+### Proceed to Checkout:
+* Include a "Proceed to Checkout" button:
+* Place a clear and prominent button on the cart page that users can click to proceed to the checkout process.
+* When clicked, direct users to the checkout page to complete the booking process.
+
+### Save Cart:
+* Allow users to save the cart for later:
+* Implement the functionality for users to save their cart for future reference.
+* Provide options for users to sign in or create an account to save the cart across different devices.
+
 
 *
 
