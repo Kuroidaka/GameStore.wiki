@@ -260,7 +260,7 @@
 * Pay attention to responsive design to ensure the homepage functions well on different devices and screen sizes.
 * Monitor user engagement and conversion rates to evaluate the effectiveness of the implemented elements and make adjustments as needed.
 
-#Cart 
+# Cart 
 
 ### Cart Summary:
 * Display a summary of the games in the cart:
