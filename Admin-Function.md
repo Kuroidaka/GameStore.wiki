@@ -15,7 +15,7 @@
 * Create a reporting module that generates revenue reports in different formats (PDF, CSV, etc.).
 * Provide options for admins to export revenue data in a downloadable format.
 
-# Game Management:
+# [Game Management:](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page)
 
 ### Modify game status, quantity, name, and details:
 
@@ -61,7 +61,7 @@
 * Develop a registration functionality for customer accounts.
 * Store customer account information securely in a database or user management system.
 
-###Modify user account information:
+### Modify user account information:
 
 * Build a user profile page where customers can view and update their account information.
 * Implement validation and security measures for account updates.
