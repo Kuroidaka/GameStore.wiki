@@ -1,5 +1,6 @@
 Welcome to the GameStore wiki!
-MAIN CONTENT : 
+OverView: 
+MAIN PAGES: [LINK](https://github.com/idaka123/GameStore/wiki/Main-pages)
 Our Team member: 
  * Phạm Doãn Cảnh (21520642): Fullstack, Tester
  * Trần Thanh Sơn(2152557): DBA, Frontend
