@@ -1,7 +1,7 @@
 # Admin
 The admin section of the game rental store provides various management functionalities for administrators.
 
-1. Authenticate
+1. [Authenticate](https://github.com/idaka123/GameStore/wiki/Admin-Function#authenticate)
 
 2. [Revenue Management](https://github.com/idaka123/GameStore/wiki/Admin-Function#revenue-management)
 
