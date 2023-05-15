@@ -2,7 +2,7 @@ Welcome to the GameStore wiki!
 * [OverView](https://github.com/idaka123/GameStore/wiki/Overview)
 * [MAIN PAGES](https://github.com/idaka123/GameStore/wiki/Main-pages)
 * [Technology](https://github.com/idaka123/GameStore/wiki/Technology)
-* [UI-template]: [LINK](https://github.com/idaka123/GameStore/wiki/UI)
+* [UI TEMPLATE](https://github.com/idaka123/GameStore/wiki/UI)
 ## Our Team member: 
  * Phạm Doãn Cảnh (21520642): Fullstack, Tester
  * Trần Thanh Sơn(2152557): DBA, Frontend
