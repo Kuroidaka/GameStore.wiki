@@ -1,5 +1,5 @@
 Welcome to the GameStore wiki!
-
+MAIN CONTENT : 
 Our Team member: 
  * Phạm Doãn Cảnh (21520642): Fullstack, Tester
  * Trần Thanh Sơn(2152557): DBA, Frontend
