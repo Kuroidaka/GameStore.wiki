@@ -2,6 +2,7 @@
 
 **Admin**
 
+Header: https://github.com/idaka123/GameStore/wiki/HEADER-LAYOUT
 source: [Link](https://github.com/idaka123/GameStore-Admin)
 
 Description: 
