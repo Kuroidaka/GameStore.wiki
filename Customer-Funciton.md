@@ -355,29 +355,3 @@
 * Provide options for users to sign in or create an account to save the cart across different devices.
 
 
-*
-
-*
-
-*
-
-*
-
-*
-
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-
-
