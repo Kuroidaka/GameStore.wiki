@@ -35,5 +35,7 @@ the administrator will have an improved and efficient experience in managing gam
 ![image](https://github.com/idaka123/GameStore/assets/88271496/862fd8d1-b635-4a6f-89a5-88e49f054505)
 ![image](https://github.com/idaka123/GameStore/assets/88271496/edd199dd-c4a2-4846-8d0c-225acb3f101d)
 * If the query is successful, then return 'successful update' message with status 200
+![image](https://github.com/idaka123/GameStore/assets/88271496/b1cd8566-c956-4d6f-a499-4cd0d5ea9f46)
 * If not, return the ‘Server Error’ message with status 500
+![image](https://github.com/idaka123/GameStore/assets/88271496/969ca029-f52b-42de-98d0-ac99a4635931)
 * If the request is not from admin, then return the message 'Access denied. User is not authorized.' with status 401
