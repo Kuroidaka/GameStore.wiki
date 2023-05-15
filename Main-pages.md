@@ -1,4 +1,4 @@
-# Admin
+# [ADMIN](https://github.com/idaka123/GameStore/wiki/Admin-Function)
 The admin section of the game rental store provides various management functionalities for administrators.
 
 1. Authenticate
