@@ -98,18 +98,52 @@ the administrator will have an improved and efficient experience in managing gam
 * If the request is not from admin, then return the message 'Access denied. User is not authorized.' with status 401
 ![image](https://github.com/idaka123/GameStore/assets/88271496/34fafb2a-2512-4217-9e08-05ddb433126b)
 
-## Task 6: Create.
 
-* Request the with url 'Create?id' with data header { token }
-* Check the token through the middleware 
-* If token is provided is invalid then response with status(401) with data { msg: 'Token is invalid' } 
-* Else decode token to get the username from token then active the controller game creating
+## Task 6: Create Game (Insert Game).
 
-* First check the game is exist on the database 
-> SELECT top 1 * from GAME where id = @id
-* If the row have result then continue else response status(404) and data { msg: 'game've already existed'}
-* Else incase game does not exist in database, call the query
-> INSERT INTO Games (game_name, release_date, developer, rating, price, genre, platform, description) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-* if Create successful response status(200)
-> incase the server is down response status(500) with error data 
+### Frontend 
 
+1. Create a new game follow the steps below:
+   * Click the Import Button
+      > The modal will show up, modal contains input fields base on edit modal, contain `Name`, `Release Date`, `Developer`, `Price`, `Genre`, `Platform`, `Description`, `Image`, `Video`
+
+      > Genre is accepts only one of these data (`Action`,`Adventure`,`Role-playing`,`Simulation`,`Strategy`,`Sports`,`Rhythm`,`Other`)
+      
+      > Platform is accepts only one of these data (`PC`,`PlayStation`,`Xbox`,`Nintendo`,`Mobile`,`VR`,`Other`)
+
+      > Image is accepts file png, 
+
+   * Click into some of them to edit
+      > Each input field having it's string type except `Video` and `Image` having type of file
+
+      > Maximun 5 images and 1 video for a game data
+
+   * Click the Submit button to complete the import process
+    
+
+2. Call the API request function:
+ 
+   * Using url : `game/insert` with the data body is only contain the data user've just input, ex: `{ game_name: 'DMC',... }`
+   * Wait for the response and render the `{ msg }` base on it's status `200, 404, 401`
+   
+### Backend
+
+1. Middleware:
+
+   * If token is provided is invalid then response with `status(401)` with data `{ msg: 'Token is invalid' }`
+   * Else decode token to get the username from token then active the controller game editing
+2. Game Inserting (Game Creating) 
+  
+   * Check whether the request is created by admin users or not base on the username returned from middleware
+     > Using the query `SELECT * FROM ${process.env.DATABASE_NAME}.Admins WHERE username = @username`
+     
+     > If not the admin response `status(401)` with the `{ msg : 'Access denied. User not authorized.'}`
+
+   * If the request is from admin then process a function to filter the data have been change from frontend to update into a query request to database
+     > using this query `INSERT INTO Games (game_name, release_date, developer, rating, price, genre, platform, description) VALUES (`@game_name`, `@release_date`, `@developer`, `@rating`, `@price`, `@genre`, `@platform`, `@description`)`
+    
+   * Retrieve information from the request body `{ game_name, ... }` and update the database with the corresponding id in the url.
+
+     > Response `status(200)` with data `{ msg : 'Game created successfully' }`  
+
+     > incase the server is down response status(500) with error data 
