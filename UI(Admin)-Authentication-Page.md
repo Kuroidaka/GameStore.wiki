@@ -21,7 +21,7 @@ As a new admin, I want to be able to register a new account, so that I can gain 
 
 > Allow user to registering a new admin account
 
-## Acceptance Criteria:
+## Acceptance Criteria
 
 * When I navigate to the admin registration page, I should see fields where I can input my chosen username, email, and password.
 * The registration form should include a field to confirm my password to avoid typing mistakes.
@@ -30,10 +30,10 @@ As a new admin, I want to be able to register a new account, so that I can gain 
 * If the registration is unsuccessful, I should receive an error message detailing what went wrong.
 
 # Validation 
-As an Admin,I want the authentication page to reliably validate the registration and login inputs,So that I can ensure that only authenticated and properly registered users can access the system.
+As an Admin , I want the authentication page to reliably validate the registration and login inputs,So that I can ensure that only authenticated and properly registered users can access the system.
 
 
-## Acceptance Criteria :
+## Acceptance Criteria 
 * The system should not display the entered password in clear text. It should be masked or replaced by placeholder characters (such as asterisks or dots) to maintain security.
 
 <img width="382" alt="image" src="https://user-images.githubusercontent.com/75541791/236761613-1562fbdf-36a1-4b9f-8415-60fe7e78b9b0.png">
@@ -42,7 +42,7 @@ As an Admin,I want the authentication page to reliably validate the registration
 
 <img width="444" alt="image" src="https://user-images.githubusercontent.com/75541791/236761679-ae8853fa-22c5-4440-aac5-ccb77cfce2c7.png">
 
-### For the registration page:
+### For the registration page
 * When I enter an email, username, password, and confirm password, the system should verify that all fields are filled in. If any field is left empty, the system should display an error message prompting me to fill in all required fields.
 
 * When I enter an email in the email field, the system should validate that the email is in a correct format (i.e., [example@example.com](mailto:example@example.com)). If the format is incorrect, an error message should be displayed.
@@ -55,7 +55,7 @@ As an Admin,I want the authentication page to reliably validate the registration
 
 <img width="422" alt="image" src="https://user-images.githubusercontent.com/75541791/236761739-8dfa9f4e-f69b-49b0-9ea4-fedc02267f83.png">
 
-### For the login page:
+### For the login page
 * When I enter an email and password, the system should check that the email and password combination matches a registered user in the system. If there is no match, an error message should be displayed.
 
 * When I enter an email and password and click on the "Login" button, I should be redirected to the dashboard if the email and password combination is correct. If the combination is incorrect, I should remain on the login page with an error message displayed.
