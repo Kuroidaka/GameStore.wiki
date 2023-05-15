@@ -73,7 +73,49 @@
 
 * Display the discounted price and indicate the applied discount on the PDP
 
-# User Profile:
+# PLP (Product List Page)
+
+#### Display Products:
+
+* Retrieve and display a list of products:
+* Implement logic to retrieve products from the database based on specific criteria such as category, filters, or search queries.
+* Display product images, titles, prices, and brief descriptions for each product.
+* Render the product list on the PLP.
+
+#### Sorting and Filtering:
+
+* Allow users to sort products:
+* Provide sorting options such as price, date added, or relevance.
+* Implement the necessary logic to sort the product list based on the selected criteria.
+* Update the displayed product list dynamically when sorting options are applied.
+
+### Provide filter options:
+* Implement filter options based on attributes like genre, brand, platform, tag, etc.
+* Allow users to select filters to refine the product list according to their preferences.
+* Apply the selected filters and update the displayed product list accordingly.
+
+### Pagination and Load More:
+
+* Split the product list into multiple pages:
+* Determine the number of products to display per page.
+* Implement pagination to split the product list into multiple pages.
+* Display navigation buttons or links to allow users to move between pages.
+
+### Offer a "Load More" button:
+* Implement a "Load More" button at the end of each page or use infinite scrolling.
+* When clicked or scrolled, dynamically load additional products without reloading the entire page.
+* Continuously load more products until the entire product list is displayed.
+
+
+
+### Wishlists and Favorites:
+
+* Allow users to add products to their wishlists or favorites:
+* Implement options for users to add products to their wishlists or favorites.
+* Provide intuitive UI elements, such as a heart icon, to indicate wishlist or favorite status.
+* Allow users to click the icon to add or remove products from their wishlists or favorites.
+
+# User Profile:**
 
 ### User Dashboard
 
