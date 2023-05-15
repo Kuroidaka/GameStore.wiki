@@ -140,7 +140,7 @@ the administrator will have an improved and efficient experience in managing gam
      > If not the admin response `status(401)` with the `{ msg : 'Access denied. User not authorized.'}`
 
    * If the request is from admin then process a function to filter the data have been change from frontend to update into a query request to database
-     > using this query `INSERT INTO Games (game_name, release_date, developer, rating, price, genre, platform, description) VALUES (`@game_name`, `@release_date`, `@developer`, `@rating`, `@price`, `@genre`, `@platform`, `@description`)`
+     > using this query `INSERT INTO Games (game_name, release_date, developer, rating, price, genre, platform, description) VALUES (@game_name, @release_date, @developer, @rating, @price, @genre, @platform, @description)`
     
    * Retrieve information from the request body `{ game_name, ... }` and update the database with the corresponding id in the url.
 
