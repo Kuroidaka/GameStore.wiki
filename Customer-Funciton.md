@@ -115,7 +115,7 @@
 * Provide intuitive UI elements, such as a heart icon, to indicate wishlist or favorite status.
 * Allow users to click the icon to add or remove products from their wishlists or favorites.
 
-# User Profile:**
+# User Profile:
 
 ### User Dashboard
 
