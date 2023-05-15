@@ -6,6 +6,7 @@
    * Include a "Login" button for submitting the form.
    * Design a registration form for new admin users to create an account, including fields such as username, password, password confirm and email.
    * Include a "Register" button for submitting the registration form.
+   * Include a "Already account, sign up now" for admin had an account before
 
 ### User Registration:
    * Create a database table or collection to store admin user data, including username, hashed password, and email.
