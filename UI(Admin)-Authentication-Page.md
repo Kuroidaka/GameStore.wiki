@@ -9,7 +9,9 @@ As an admin, I want to be able to input my account information on the login page
 
 ## Acceptance Criteria:
 
+* The app having a function for automative redirect to auth page if the Token've still not stored on local storage
 * When I navigate to the admin login page, I should see fields where I can input my username and password.
+* On the password input field there is a eye icon to allow user reviewing the password've just input
 * There should be a visible 'Login' button to submit my credentials.
 * If my credentials are incorrect, I should receive an error message.
 * If my credentials are correct, I should be redirected to the admin page.
