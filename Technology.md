@@ -1,7 +1,13 @@
-#Backend
+# Frontend 
+
+- ReactJS 
+- Redux 
+- Socket Client 
+> (investigating)
+# Backend
 
 - Nodejs(Express) 
 - JWT
 - Socket.io
-
+> (investigating)
 
