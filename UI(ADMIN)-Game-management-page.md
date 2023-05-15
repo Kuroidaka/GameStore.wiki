@@ -1,6 +1,4 @@
-# As an administrator of the game store web app,
-# I want to update the game management page UI,
-# So that I can efficiently manage the game products.
+# As an administrator of the game store web app, I want to update the game management page UI, so that I can efficiently manage the game products.
 
 ## Task 1: Update the header section
 As an administrator,
