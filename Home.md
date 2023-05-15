@@ -1,4 +1,6 @@
 Welcome to the GameStore wiki!
+
+## Content 
 * [OverView](https://github.com/idaka123/GameStore/wiki/Overview)
 * [MAIN PAGES](https://github.com/idaka123/GameStore/wiki/Main-pages)
 * [Technology](https://github.com/idaka123/GameStore/wiki/Technology)
