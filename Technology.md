@@ -1,21 +1,21 @@
 # Frontend 
 
-- ReactJS 
-- Redux 
-- Socket Client 
+* ReactJS 
+* Redux 
+* Socket Client 
 > (investigating)
 # Backend
 
-- Nodejs(Express) 
-- JWT
-- Socket.io
+* Nodejs(Express) 
+* JWT
+* Socket.io
 > (investigating)
 
 # Database 
 
-- MySQL 
+* MySQL 
 
 # Deploy 
-- Vercel 
-- Render 
-- AWS
+* Vercel 
+* Render 
+* AWS
