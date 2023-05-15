@@ -2,7 +2,7 @@
 
 ## Task 1: Update the header section
 As an administrator,
-I want to see a title "Game product" and two buttons for importing and exporting games,
+I want to see a title "Game product" and two buttons for importing and exporting games
 So that I can easily identify and perform import/export operations.
 ![Screenshot_118](https://github.com/idaka123/GameStore/assets/91709267/f8e66840-7ceb-4a3f-81ad-adfa3a33c836)
 ### Acceptance Criteria
