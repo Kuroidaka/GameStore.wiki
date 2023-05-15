@@ -281,7 +281,7 @@
 * Implement buttons or input fields to increase or decrease the quantity of games.
 * Handle multiple copies of a game in the cart appropriately, considering availability and rental limitations.
 
-## Rental Duration:
+### Rental Duration:
 
 * Display the selected rental duration for each game in the cart:
 * Retrieve and display the rental duration selected by the user for each game in the cart.
