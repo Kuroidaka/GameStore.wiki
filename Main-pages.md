@@ -22,7 +22,7 @@ The customer section of the game rental store is dedicated to providing a seamle
 
 2. [Products Detail](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#pdp-product-detail-page)
 
-3. Products Catalog
+3. [Products Catalog](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#plp-product-list-page)
 
 4. [User Profile](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#user-profile)
 5. [About us](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#about-us)
