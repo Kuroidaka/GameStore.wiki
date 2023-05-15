@@ -15,7 +15,7 @@ The admin section of the game rental store provides various management functiona
 
 7. Notification Management
 
-# Customer 
+# [CUSTOMER](https://github.com/idaka123/GameStore/wiki/Customer-Funciton) 
 The customer section of the game rental store is dedicated to providing a seamless experience for customers.
 
 1. Authenticate
