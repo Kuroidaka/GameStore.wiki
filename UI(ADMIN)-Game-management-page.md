@@ -10,14 +10,7 @@ So that I can easily identify and perform import/export operations.
 * Two buttons for importing and exporting games should be visible.
 ## Task 2: Update the search bar
 As an administrator,
-I want an improved search bar functionality, using url 'game?gamename' with data 
-> { gameName }
- - From server will use the query 
-> SELECT TOP 1 * FROM Game WHERE gameName = @gameName
-
- - If having data response status(200) and data {game}
- - Else response status(404) and { msg: 'game not found' }
-
+I want an improved search bar functionality,
 So that I can quickly find specific games in the game management page.
 ![Screenshot_120](https://github.com/idaka123/GameStore/assets/91709267/06a2fd3f-b86a-4975-8d49-e1c03d3ede86)
 
@@ -36,15 +29,11 @@ So that I can easily understand the game details and their status.
 * If the stock column's digit is less than 10, the color should be red; otherwise, it should be blue.
 By implementing these updates to the game management page UI,
 the administrator will have an improved and efficient experience in managing game products.
-
-## Task 4: Delete 
-As an administrator,
-I want delete game if I want, using url 'gameDelete?id' with data 
-> Header contains Token 
- - First from the token from header we will go to a middleware to authorize token is admin
-then
- - We will use the query 
-> DELETE FROM Games WHERE id = @id
-
- - If successful response status(200) and { msg: successful }
- - Else response status(404) and { msg: 'game not found' }
+## Task 5: Edit game lists.
+* Check whether the request is created by admin users or not
+* If the request is from admin, then retrieve information from the request body and update the database with the corresponding id in the url.
+![image](https://github.com/idaka123/GameStore/assets/88271496/862fd8d1-b635-4a6f-89a5-88e49f054505)
+![image](https://github.com/idaka123/GameStore/assets/88271496/edd199dd-c4a2-4846-8d0c-225acb3f101d)
+* If the query is successful, then return 'successful update' message with status 200
+* If not, return the ‘Server Error’ message with status 500
+* If the request is not from admin, then return the message 'Access denied. User is not authorized.' with status 401
