@@ -12,7 +12,7 @@
 > (investigating)
 
 # Database 
-
+* Database schema: [LINK](https://github.com/idaka123/GameStore/wiki/Database-Schema)
 * MySQL 
 
 # Deploy 
