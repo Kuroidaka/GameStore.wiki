@@ -18,14 +18,13 @@ The admin section of the game rental store provides various management functiona
 # Customer 
 The customer section of the game rental store is dedicated to providing a seamless experience for customers.
 
-1. Authenticate
+1. [Authenticate](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#authenticate-)
 
-2. Products Detail
+2. [Products Detail](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#pdp-product-detail-page)
 
 3. Products Catalog
 
-4. User Profile
+4. [User Profile](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#user-profile)
+5. [About us](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#about-us)
 
-5. About us
-
-6. Cart
+6. [Cart](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#cart)
