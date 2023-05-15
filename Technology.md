@@ -11,3 +11,11 @@
 - Socket.io
 > (investigating)
 
+# Database 
+
+- MySQL 
+
+# Deploy 
+- Vercel 
+- Render 
+- AWS
