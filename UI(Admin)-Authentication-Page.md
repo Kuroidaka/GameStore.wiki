@@ -13,8 +13,10 @@ As an admin, I want to be able to input my account information on the login page
 * When I navigate to the admin login page, I should see fields where I can input my username and password.
 * On the password input field there is a eye icon to allow user reviewing the password've just input
 * There should be a visible 'Login' button to submit my credentials.
+* There should be a visible 'Register new account' button to slide into registering form
 * If my credentials are incorrect, I should receive an error message.
 * If my credentials are correct, I should be redirected to the admin page.
+
 # Register
 As a new admin, I want to be able to register a new account, so that I can gain access to the admin functionalities.
 
@@ -27,7 +29,9 @@ As a new admin, I want to be able to register a new account, so that I can gain 
 
 * When I navigate to the admin registration page, I should see fields where I can input my chosen username, email, and password.
 * The registration form should include a field to confirm my password to avoid typing mistakes.
-* There should be a visible 'Register' button to submit my registration details.
+* There should be a visible 'Next' button to submit my registration details, then the App will call the API '/signup' with the body data contains { username, email, password }
+* When receive data from frontend through the API contain '/signup', 
+* There should be a visible 'Already have an account' button to slide back to the login form.
 * After successful registration, I should receive a confirmation email.
 * If the registration is unsuccessful, I should receive an error message detailing what went wrong.
 
