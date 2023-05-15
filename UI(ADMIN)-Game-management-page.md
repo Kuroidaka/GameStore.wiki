@@ -30,8 +30,10 @@ So that I can easily understand the game details and their status.
 By implementing these updates to the game management page UI,
 the administrator will have an improved and efficient experience in managing game products.
 ## Task 5: Edit game lists.
+* If token is provided is invalid then response with status(401) with data { msg: 'Token is invalid' } 
+* Else decode token to get the username from token then active the controller game editing
 * Check whether the request is created by admin users or not
-* If the request is from admin, then retrieve information from the request body and update the database with the corresponding id in the url.
+* If the request is from admin, then retrieve information from the request body { game_name, ... } and update the database with the corresponding id in the url.
 ![image](https://github.com/idaka123/GameStore/assets/88271496/862fd8d1-b635-4a6f-89a5-88e49f054505)
 ![image](https://github.com/idaka123/GameStore/assets/88271496/edd199dd-c4a2-4846-8d0c-225acb3f101d)
 * If the query is successful, then return 'successful update' message with status 200
