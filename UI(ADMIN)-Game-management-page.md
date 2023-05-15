@@ -50,14 +50,45 @@ the administrator will have an improved and efficient experience in managing gam
 
 ### Frontend 
 
-* Editing the game information follow the steps below:
-> Click the edit icon at the end of each game row -> the edit modal will show up
-> 
+1. Editing the game information follow the steps below:
+   * Click the edit icon at the end of each game row 
+      > The edit modal will show up
+   * Click into some of them to edit
+      > Each input field having it's old value
+   * Click the Submit button to complete the modify process
+    
 
-* If token is provided is invalid then response with status(401) with data { msg: 'Token is invalid' } 
-* Else decode token to get the username from token then active the controller game editing
-* Check whether the request is created by admin users or not
-* If the request is from admin, then retrieve information from the request body { game_name, ... } and update the database with the corresponding id in the url.
+2. Call the API request function:
+ 
+   * Using url : `game/edit?id` with the data body is only contain the data user've just modify, ex: `{ game_name: 'DMC',... }`
+   * Wait for the response and render the `{ msg }` base on it's status `200, 404, 401`
+   
+### Backend
+
+1. Middleware:
+
+   * If token is provided is invalid then response with `status(401)` with data `{ msg: 'Token is invalid' }`
+   * Else decode token to get the username from token then active the controller game editing
+2. Game edit 
+  
+   * Check whether the request is created by admin users or not base on the username returned from middleware
+     > Using the query `SELECT * FROM ${process.env.DATABASE_NAME}.Admins WHERE username = @username`
+     
+     > If not the admin response `status(401)` with the `{ msg : 'Access denied. User not authorized.'}`
+
+   * If the request is from admin, then check the game exist base on the id from param 
+     > Using this query `SELECT * FROM ${process.env.DATABASE_NAME}.Games WHERE id = @id`
+    
+     > If the game does not exist then response `status(404)` with data `{ msg: 'Game not found' }`
+
+   * If exist game on database then process a function to filter the data have been change from frontend to update into a query request to database
+     > using this query `UPDATE Games SET ${queryUpdate} WHERE id=${id}`
+
+     > `queryUpdate` is the data filtered after the filter function
+
+   * Retrieve information from the request body `{ game_name, ... }` and update the database with the corresponding id in the url.
+
+
 ![image](https://github.com/idaka123/GameStore/assets/88271496/862fd8d1-b635-4a6f-89a5-88e49f054505)
 ![image](https://github.com/idaka123/GameStore/assets/88271496/edd199dd-c4a2-4846-8d0c-225acb3f101d)
 * If the query is successful, then return 'successful update' message with status 200
