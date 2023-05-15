@@ -10,7 +10,14 @@ So that I can easily identify and perform import/export operations.
 * Two buttons for importing and exporting games should be visible.
 ## Task 2: Update the search bar
 As an administrator,
-I want an improved search bar functionality,
+I want an improved search bar functionality, using url 'game?gamename' with data 
+> { gameName }
+ - From server will use the query 
+> SELECT TOP 1 * FROM Game WHERE gameName = @gameName
+
+ - If having data response status(200) and data {game}
+ - Else response status(404) and { msg: 'game not found' }
+
 So that I can quickly find specific games in the game management page.
 ![Screenshot_120](https://github.com/idaka123/GameStore/assets/91709267/06a2fd3f-b86a-4975-8d49-e1c03d3ede86)
 
@@ -29,3 +36,15 @@ So that I can easily understand the game details and their status.
 * If the stock column's digit is less than 10, the color should be red; otherwise, it should be blue.
 By implementing these updates to the game management page UI,
 the administrator will have an improved and efficient experience in managing game products.
+
+## Task 4: Delete 
+As an administrator,
+I want delete game if I want, using url 'gameDelete?id' with data 
+> Header contains Token 
+ - First from the token from header we will go to a middleware to authorize token is admin
+then
+ - We will use the query 
+> DELETE FROM Games WHERE id = @id
+
+ - If successful response status(200) and { msg: successful }
+ - Else response status(404) and { msg: 'game not found' }
