@@ -29,6 +29,23 @@ So that I can easily understand the game details and their status.
 * If the stock column's digit is less than 10, the color should be red; otherwise, it should be blue.
 By implementing these updates to the game management page UI,
 the administrator will have an improved and efficient experience in managing game products.
+
+## Task 4: Delete.
+
+* request the with url 'delete?id' with data header { token }
+* Check the token through the middleware 
+* If token is provided is invalid then response with status(401) with data { msg: 'Token is invalid' } 
+* Else decode token to get the username from token then active the controller game deleting
+
+* First check the game is exist on the database 
+> SELECT top 1 * from GAME where id = @id
+* If the row does not have result then continue else response status(404) and data { msg: 'game do not exist'}
+* Else incase game exist in database, call the query
+> DELETE FROM Games WHERE id= @id
+* if delete successful response status(200)
+
+> incase the server is down response status(500) with error data 
+
 ## Task 5: Edit game lists.
 * If token is provided is invalid then response with status(401) with data { msg: 'Token is invalid' } 
 * Else decode token to get the username from token then active the controller game editing
@@ -42,4 +59,19 @@ the administrator will have an improved and efficient experience in managing gam
 ![image](https://github.com/idaka123/GameStore/assets/88271496/969ca029-f52b-42de-98d0-ac99a4635931)
 * If the request is not from admin, then return the message 'Access denied. User is not authorized.' with status 401
 ![image](https://github.com/idaka123/GameStore/assets/88271496/34fafb2a-2512-4217-9e08-05ddb433126b)
+
+## Task 6: Create.
+
+* Request the with url 'Create?id' with data header { token }
+* Check the token through the middleware 
+* If token is provided is invalid then response with status(401) with data { msg: 'Token is invalid' } 
+* Else decode token to get the username from token then active the controller game creating
+
+* First check the game is exist on the database 
+> SELECT top 1 * from GAME where id = @id
+* If the row have result then continue else response status(404) and data { msg: 'game've already existed'}
+* Else incase game does not exist in database, call the query
+> INSERT INTO Games (game_name, release_date, developer, rating, price, genre, platform, description) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+* if Create successful response status(200)
+> incase the server is down response status(500) with error data 
 
