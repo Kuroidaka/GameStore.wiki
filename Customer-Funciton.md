@@ -1,4 +1,4 @@
-# Authenticate:
+# [Authenticate :](https://github.com/idaka123/GameStore/wiki/UI(Admin)-Authentication-Page) 
 
 * To allow new users to register for an account, create a registration form that collects necessary information such as name, email, and password. Add validation to ensure the input is correct. Provide a registration button to submit the form.
 
