@@ -47,6 +47,13 @@ the administrator will have an improved and efficient experience in managing gam
 > incase the server is down response status(500) with error data 
 
 ## Task 5: Edit game lists.
+
+### Frontend 
+
+* Editing the game information follow the steps below:
+> Click the edit icon at the end of each game row -> the edit modal will show up
+> 
+
 * If token is provided is invalid then response with status(401) with data { msg: 'Token is invalid' } 
 * Else decode token to get the username from token then active the controller game editing
 * Check whether the request is created by admin users or not
