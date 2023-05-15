@@ -39,3 +39,5 @@ the administrator will have an improved and efficient experience in managing gam
 * If not, return the ‘Server Error’ message with status 500
 ![image](https://github.com/idaka123/GameStore/assets/88271496/969ca029-f52b-42de-98d0-ac99a4635931)
 * If the request is not from admin, then return the message 'Access denied. User is not authorized.' with status 401
+![image](https://github.com/idaka123/GameStore/assets/88271496/34fafb2a-2512-4217-9e08-05ddb433126b)
+
