@@ -1,7 +1,6 @@
 **NOTE: 
 _We are still investigating on this_ **
 # FIRST VERISON
-![mnhgvcx](https://github.com/idaka123/GameStore/assets/91709267/75f86659-9ba9-4fa6-b2a1-3b2923e6c050)
 
 
 ***
