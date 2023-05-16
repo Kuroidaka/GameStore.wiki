@@ -146,4 +146,4 @@ the administrator will have an improved and efficient experience in managing gam
 
      > Response `status(200)` with data `{ msg : 'Game created successfully' }`  
 
-     > incase the server is down response status(500) with error data 
+     > incase the server is down response `status(500)` with error data 
