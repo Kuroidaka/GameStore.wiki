@@ -78,7 +78,7 @@
 * Implement a review management system that associates reviews with specific games.
 * Allow admins to view reviews for a specific game and update the status of each comment (public, rejected, pending).
 
-# Admin Account Management:
+# [Admin Account Management](https://github.com/idaka123/GameStore/wiki/UI(Admin)-Admin-Account-Management)t:
 
 ### Create new admin accounts:
 
