@@ -109,9 +109,9 @@ the administrator will have an improved and efficient experience in managing gam
 
       > Genre is accepts only one of these data (`Action`,`Adventure`,`Role-playing`,`Simulation`,`Strategy`,`Sports`,`Rhythm`,`Other`)
       
-      > Platform is accepts only one of these data (`PC`,`PlayStation`,`Xbox`,`Nintendo`,`Mobile`,`VR`,`Other`)
+      > `Platform` is accepts only one of these data (`PC`,`PlayStation`,`Xbox`,`Nintendo`,`Mobile`,`VR`,`Other`)
 
-      > Image is accepts file png, 
+      > `Image` is accepts file png, 
 
    * Click into some of them to edit
       > Each input field having it's string type except `Video` and `Image` having type of file
