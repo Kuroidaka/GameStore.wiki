@@ -26,7 +26,8 @@ So that I can quickly find specific games in the game management page.
    2. Action: containing 
       * Filter: get all the games follow specific platform (`'PC', 'PlayStation', 'Xbox', 'Nintendo', 'Mobile', 'VR', 'Other`) 
       * Sort: `('Sort by Name', 'Sort by Date Decs', 'Sort by Date Acs', 'Last Edited')`
-      * Search: Search the game follow it's name (For more information )
+      * Search: Search the game follow it's name [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-2-update-the-search-bar)
+      * Add new Game: Button with color `var(--first-color)` using the Button Component have been setup in source ...
    3. Game List: Displays the list of games currently stored. It consists of a table with columns for ID, Title, Genre, and Actions.
    4. 
    5. Add New Game Form: Allows administrators to add a new game to the list. It includes input fields for the game's title and genre, along with an "Add Game" button.
