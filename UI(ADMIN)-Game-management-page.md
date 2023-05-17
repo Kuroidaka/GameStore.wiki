@@ -32,7 +32,7 @@ the administrator will have an improved and efficient experience in managing gam
 
 ## Task 4: Delete.
 
-* request the with url 'delete?id' with data header { token }
+* request the with url `delete?id` with data header { token }
 * Check the token through the middleware 
 * If token is provided is invalid then response with status(401) with data { msg: 'Token is invalid' } 
 * Else decode token to get the username from token then active the controller game deleting
