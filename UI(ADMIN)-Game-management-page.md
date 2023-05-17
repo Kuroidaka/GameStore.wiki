@@ -34,17 +34,17 @@ the administrator will have an improved and efficient experience in managing gam
 
 * request the with url `delete?id` with data header { token }
 * Check the token through the middleware 
-* If token is provided is invalid then response with status(401) with data { msg: 'Token is invalid' } 
+* If token provided is invalid then return the response with status(401) and json { msg: 'Token is invalid' } 
 * Else decode token to get the username from token then active the controller game deleting
 
-* First check the game is exist on the database 
+* First check if the game already existed in the database 
 > SELECT top 1 * from GAME where id = @id
-* If the row does not have result then continue else response status(404) and data { msg: 'game do not exist'}
-* Else incase game exist in database, call the query
+* If the result is empty then return a response with status(404) and json { msg: 'game do not exist'}
+* Else execute this query
 > DELETE FROM Games WHERE id= @id
-* if delete successful response status(200)
+* if delete successfully, return the response with status(200)
 
-> incase the server is down response status(500) with error data 
+> In case the server is down response status(500) with error data 
 
 ## Task 5: Edit game lists.
 
