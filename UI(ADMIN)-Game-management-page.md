@@ -20,20 +20,24 @@ So that I can quickly find specific games in the game management page.
 ## Task 3: Update the game list
 
 ### Frontend
-  
+  ![image](https://github.com/idaka123/GameStore/assets/75541791/dcd5a597-641e-48c0-b7ec-8b28ffa19de1)
   The Game List Management Page consists of the following components:
-
-   1. Game List: Displays the list of games currently stored. It consists of a table with columns for ID, Title, Genre, and Actions.
-   2. Add New Game Form: Allows administrators to add a new game to the list. It includes input fields for the game's title and genre, along with an "Add Game" button.
+   1. Header Title: `Game Management`
+   2. Action: containing 
+      * Filter: get all the games follow specific platform (`'PC', 'PlayStation', 'Xbox', 'Nintendo', 'Mobile', 'VR', 'Other`) 
+      * Sort: `('Sort by Name', 'Sort by Date Decs', 'Sort by Date Acs', 'Last Edited')`
+      * Search: Search the game follow it's name (For more information )
+   3. Game List: Displays the list of games currently stored. It consists of a table with columns for ID, Title, Genre, and Actions.
+   4. 
+   5. Add New Game Form: Allows administrators to add a new game to the list. It includes input fields for the game's title and genre, along with an "Add Game" button.
 
 ### Usage
    
    1. Viewing Game List
 Upon opening the Game List Management Page, the existing list of games will be displayed in the table under the "Game List" section. Each row represents a game and includes the following information:
 
-   * ID: The unique identifier of the game.
-   * Title: The title or name of the game.
-   * Genre: The genre or category of the game.
+   Base on the above the template contain 4 main section():  
+  
    * Actions: This column contains a "Delete" button for each game entry. Clicking the "Delete" button will remove the corresponding game from the list.
 
    2. Adding a Game
