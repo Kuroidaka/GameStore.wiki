@@ -18,17 +18,33 @@ So that I can quickly find specific games in the game management page.
 * The search bar should allow users to enter search queries.
 * The search functionality should filter and display games based on the search queries.
 ## Task 3: Update the game list
-As an administrator,
-I want the game list to be visually appealing and informative,
-So that I can easily understand the game details and their status.
-![Screenshot_119](https://github.com/idaka123/GameStore/assets/91709267/b82d32d9-5927-4597-b687-dc4eb0491376)
-### Acceptance Criteria
-* The game list should include a column for the product name.
-* The game logo and name should be displayed in the Product Name column.
-* The text color in the status column should change based on the status type.
-* If the stock column's digit is less than 10, the color should be red; otherwise, it should be blue.
-By implementing these updates to the game management page UI,
-the administrator will have an improved and efficient experience in managing game products.
+
+### Frontend
+  
+  The Game List Management Page consists of the following components:
+
+   1. Game List: Displays the list of games currently stored. It consists of a table with columns for ID, Title, Genre, and Actions.
+   2. Add New Game Form: Allows administrators to add a new game to the list. It includes input fields for the game's title and genre, along with an "Add Game" button.
+
+### Usage
+   
+   1. Viewing Game List
+Upon opening the Game List Management Page, the existing list of games will be displayed in the table under the "Game List" section. Each row represents a game and includes the following information:
+
+   * ID: The unique identifier of the game.
+   * Title: The title or name of the game.
+   * Genre: The genre or category of the game.
+   * Actions: This column contains a "Delete" button for each game entry. Clicking the "Delete" button will remove the corresponding game from the list.
+
+   2. Adding a Game
+To add a new game to the list, There is a button for adding game follow the logic:
+ 
+   3. Deleting a Game
+To delete a game from the list, follow these steps:
+
+   4. Editing a Game
+To edit game in the list
+
 
 ## Task 4: Delete.
 
