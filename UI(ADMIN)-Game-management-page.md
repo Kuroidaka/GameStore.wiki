@@ -8,7 +8,7 @@ So that I can easily identify and perform import/export operations.
 ### Acceptance Criteria
 * The header section should display the title "Game product".
 * Two buttons for importing and exporting games should be visible.
-## Task 2: Update the search bar
+## Task 2: Update the search bar[^1]
 As an administrator,
 I want an improved search bar functionality,
 So that I can quickly find specific games in the game management page.
@@ -26,9 +26,14 @@ So that I can quickly find specific games in the game management page.
    2. Action: containing 
       * Filter: get all the games follow specific platform (`'PC', 'PlayStation', 'Xbox', 'Nintendo', 'Mobile', 'VR', 'Other`) 
       * Sort: `('Sort by Name', 'Sort by Date Decs', 'Sort by Date Acs', 'Last Edited')`
-      * Search: Search the game follow it's name [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-2-update-the-search-bar)
-      * Add new Game: Button with color `var(--first-color)` using the Button Component have been setup in source ...
-   3. Game List: Displays the list of games currently stored. It consists of a table with columns for ID, Title, Genre, and Actions.
+      * Search:[^1] Search the game follow it's name [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-2-update-the-search-bar)
+      * Add new Game: Button with color `var(--first-color)` using the Button Component have been setup in source [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-6-create-game-insert-game)
+   3. Game List: Displays the list of games currently stored. It consists of a table with columns for
+      * Game Information: 
+         with title in this format `game name/ brand`
+
+![image](https://github.com/idaka123/GameStore/assets/75541791/3a489eb6-ed26-4f1f-982c-502aa52cf87c) 
+ 
    4. 
    5. Add New Game Form: Allows administrators to add a new game to the list. It includes input fields for the game's title and genre, along with an "Add Game" button.
 
