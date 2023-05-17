@@ -39,7 +39,7 @@ the administrator will have an improved and efficient experience in managing gam
 
 * First check if the game already existed in the database 
 > SELECT top 1 * from GAME where id = @id
-* If the result is empty then return a response with status(404) and json { msg: 'game do not exist'}
+* If the result is empty then return a response with status(404) and json `{ msg: 'game does not exist'}`
 * Else execute this query
 > DELETE FROM Games WHERE id= @id
 * if delete successfully, return the response with status(200)
@@ -61,7 +61,7 @@ the administrator will have an improved and efficient experience in managing gam
 2. Call the API request function:
  
    * Using url : `game/edit?id` with the data body is only contain the data user've just modify, ex: `{ game_name: 'DMC',... }`
-   * Wait for the response and render the `{ msg }` base on it's status `200, 404, 401`
+   * Wait for the response and render the `{ msg }` base on its status `200, 404, 401`
    
 ### Backend
 
@@ -74,7 +74,7 @@ the administrator will have an improved and efficient experience in managing gam
    * Check whether the request is created by admin users or not base on the username returned from middleware
      > Using the query `SELECT * FROM ${process.env.DATABASE_NAME}.Admins WHERE username = @username`
      
-     > If not the admin response `status(401)` with the `{ msg : 'Access denied. User not authorized.'}`
+     > If not the admin, then return response with `status(401)` and json `{ msg : 'Access denied. User not authorized.'}`
 
    * If the request is from admin, then check the game exist base on the id from param 
      > Using this query `SELECT * FROM ${process.env.DATABASE_NAME}.Games WHERE id = @id`
