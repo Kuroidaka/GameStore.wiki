@@ -55,10 +55,6 @@ The Game List Management Page consists of the following components:
    1. Viewing Game List
 Upon opening the Game List Management Page, the existing list of games will be displayed in the table under the "Game List" section. Each row represents a game and includes the following information:
 
-   Base on the above the template contain 4 main section():  
-  
-   * Actions: This column contains a "Delete" button for each game entry. Clicking the "Delete" button will remove the corresponding game from the list.
-
    2. [Adding Game](https://github.com/idaka123/GameStore/wiki/UI%28ADMIN%29-Game-management-page/_edit#task-4-delete)
  
    3. [Delete a Game](https://github.com/idaka123/GameStore/wiki/UI%28ADMIN%29-Game-management-page/_edit#task-4-delete)
