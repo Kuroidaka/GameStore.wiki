@@ -8,7 +8,7 @@ So that I can easily identify and perform import/export operations.
 ### Acceptance Criteria
 * The header section should display the title "Game product".
 * Two buttons for importing and exporting games should be visible.
-## Task 2: Update the search bar[^1]
+## Task 2: Update the search bar
 As an administrator,
 I want an improved search bar functionality,
 So that I can quickly find specific games in the game management page.
@@ -20,20 +20,33 @@ So that I can quickly find specific games in the game management page.
 ## Task 3: Update the game list
 
 ### Frontend
-  ![image](https://github.com/idaka123/GameStore/assets/75541791/dcd5a597-641e-48c0-b7ec-8b28ffa19de1)
-  The Game List Management Page consists of the following components:
+  ![image](https://github.com/idaka123/GameStore/assets/75541791/aee58405-7f56-4676-accd-e8d84e4f1ac5)
+  
+The Game List Management Page consists of the following components:
    1. Header Title: `Game Management`
    2. Action: containing 
       * Filter: get all the games follow specific platform (`'PC', 'PlayStation', 'Xbox', 'Nintendo', 'Mobile', 'VR', 'Other`) 
       * Sort: `('Sort by Name', 'Sort by Date Decs', 'Sort by Date Acs', 'Last Edited')`
-      * Search:[^1] Search the game follow it's name [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-2-update-the-search-bar)
+      * Search: Search the game follow it's name [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-2-update-the-search-bar)
       * Add new Game: Button with color `var(--first-color)` using the Button Component have been setup in source [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-6-create-game-insert-game)
    3. Game List: Displays the list of games currently stored. It consists of a table with columns for
-      * Game Information: 
-         with title in this format `game name/ brand`
+      - Game Information: 
+        * Image 
+        * Platform: get data from platform column from database in Game table
+        * Title: in this format `game name/brand`
+        * Description: get data from description column from database in Game table
+        * CreateDate
+        * ModifyDate
+        * Setting button: Click on this button it will show up a new modal for editing the selected game
+![image](https://github.com/idaka123/GameStore/assets/75541791/591ec4df-7843-4cbb-a3e0-b80c5b62787a)
 
-![image](https://github.com/idaka123/GameStore/assets/75541791/3a489eb6-ed26-4f1f-982c-502aa52cf87c) 
- 
+     - Revenue for game:
+        * Monthly:
+        * Daily:
+     
+     - Price and stock
+
+
    4. 
    5. Add New Game Form: Allows administrators to add a new game to the list. It includes input fields for the game's title and genre, along with an "Add Game" button.
 
@@ -46,14 +59,11 @@ Upon opening the Game List Management Page, the existing list of games will be d
   
    * Actions: This column contains a "Delete" button for each game entry. Clicking the "Delete" button will remove the corresponding game from the list.
 
-   2. Adding a Game
-To add a new game to the list, There is a button for adding game follow the logic:
+   2. [Adding Game](https://github.com/idaka123/GameStore/wiki/UI%28ADMIN%29-Game-management-page/_edit#task-4-delete)
  
-   3. Deleting a Game
-To delete a game from the list, follow these steps:
+   3. [Delete a Game](https://github.com/idaka123/GameStore/wiki/UI%28ADMIN%29-Game-management-page/_edit#task-4-delete)
 
-   4. Editing a Game 
-To edit game in the list [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-5-edit-game-lists)
+   4. [Editing a Game](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-5-edit-game-lists)
 
 
 
