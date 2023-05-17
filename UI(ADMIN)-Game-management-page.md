@@ -42,8 +42,9 @@ To add a new game to the list, There is a button for adding game follow the logi
    3. Deleting a Game
 To delete a game from the list, follow these steps:
 
-   4. Editing a Game
-To edit game in the list
+   4. Editing a Game 
+To edit game in the list [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-5-edit-game-lists)
+
 
 
 ## Task 4: Delete.
