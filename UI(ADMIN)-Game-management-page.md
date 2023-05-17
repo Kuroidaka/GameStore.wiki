@@ -32,19 +32,51 @@ the administrator will have an improved and efficient experience in managing gam
 
 ## Task 4: Delete.
 
+### Frontend 
+
+1. Deleting the game follow the steps below:
+
+2. Call the API request function:
+ 
+   * Using url : `game/delete?id`
+   * Wait for the response and render the `{ msg }` base on its status `200, 404, 401`
+   
+### Backend
+
+1. Middleware:
+
+    * If token provided is invalid then return the response with status(401) and json { msg: 'Token is invalid' } 
+    * Else decode token to get the username from token then active the controller game editing
+2. Game edit 
+  
+   * Check whether the request is created by admin users or not base on the username returned from middleware
+     > Using the query `SELECT * FROM ${process.env.DATABASE_NAME}.Admins WHERE username = @username`
+     
+     > If not the admin, then return response with `status(401)` and json `{ msg : 'Access denied. User not authorized.'}`
+
+   * If the request is from admin, then check the game exist base on the id from param 
+     > Using this query `SELECT * FROM ${process.env.DATABASE_NAME}.Games WHERE id = @id`
+   
+   * First check if the game already existed in the database 
+     > SELECT * FROM ${process.env.DATABASE_NAME}.Games WHERE id = @id
+   * If the result is empty then return a response with status(404) and json `{ msg: 'game does not exist'}`
+   * Else execute this query
+     > DELETE FROM ${process.env.DATABASE_NAME}.Games WHERE id=@id
+   * If delete successfully, return the response with `status(200)` and `msg: 'Delete successfully'`
+
+     > In case the server is down response `status(500)` with error data 
+
+  
+
+
+
+
 * A request with url `delete?id` will be sent to backend with data header { token }
 * Check the token through the middleware 
 * If token provided is invalid then return the response with status(401) and json { msg: 'Token is invalid' } 
 * Else decode token to get the username from token then active the controller game deleting
 
-* First check if the game already existed in the database 
-> SELECT top 1 * from GAME where id = @id
-* If the result is empty then return a response with status(404) and json `{ msg: 'game does not exist'}`
-* Else execute this query
-> DELETE FROM Games WHERE id= @id
-* if delete successfully, return the response with status(200)
 
-> In case the server is down response status(500) with error data 
 
 ## Task 5: Edit game lists.
 
