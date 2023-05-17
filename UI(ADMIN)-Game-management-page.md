@@ -32,7 +32,7 @@ the administrator will have an improved and efficient experience in managing gam
 
 ## Task 4: Delete.
 
-* request the with url `delete?id` with data header { token }
+* A request with url `delete?id` will be sent to backend with data header { token }
 * Check the token through the middleware 
 * If token provided is invalid then return the response with status(401) and json { msg: 'Token is invalid' } 
 * Else decode token to get the username from token then active the controller game deleting
@@ -67,8 +67,8 @@ the administrator will have an improved and efficient experience in managing gam
 
 1. Middleware:
 
-   * If token is provided is invalid then response with `status(401)` with data `{ msg: 'Token is invalid' }`
-   * Else decode token to get the username from token then active the controller game editing
+* If token provided is invalid then return the response with status(401) and json { msg: 'Token is invalid' } 
+* Else decode token to get the username from token then active the controller game editing
 2. Game edit 
   
    * Check whether the request is created by admin users or not base on the username returned from middleware
