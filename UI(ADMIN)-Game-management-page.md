@@ -1,14 +1,7 @@
 # As an administrator of the game store web app, I want to update the game management page UI, so that I can efficiently manage the game products.
 
-## Task 1: Update the header section
-As an administrator,
-I want to see a title "Game product" and two buttons for importing and exporting games
-So that I can easily identify and perform import/export operations.
-![Screenshot_118](https://github.com/idaka123/GameStore/assets/91709267/f8e66840-7ceb-4a3f-81ad-adfa3a33c836)
-### Acceptance Criteria
-* The header section should display the title "Game product".
-* Two buttons for importing and exporting games should be visible.
-## Task 2: Update the search bar
+
+## Task 1: Update the search bar
 As an administrator,
 I want an improved search bar functionality,
 So that I can quickly find specific games in the game management page.
@@ -31,7 +24,7 @@ So that I can quickly find specific games in the game management page.
 ### Acceptance Criteria
 * The search bar should allow users to enter search queries.
 * The search functionality should filter and display games based on the search queries.
-## Task 3: Update the game list
+## Task 2: Update the game list
 
 ### Frontend
   ![image](https://github.com/idaka123/GameStore/assets/75541791/aee58405-7f56-4676-accd-e8d84e4f1ac5)
@@ -77,7 +70,7 @@ Upon opening the Game List Management Page, the existing list of games will be d
 
 
 
-## Task 4: Delete.
+## Task 3: Delete.
 
 ### Frontend 
 
@@ -125,7 +118,7 @@ Upon opening the Game List Management Page, the existing list of games will be d
 
 
 
-## Task 5: Edit game lists.
+## Task 4: Edit game lists.
 
 ### Frontend 
 
@@ -178,7 +171,7 @@ Upon opening the Game List Management Page, the existing list of games will be d
 ![image](https://github.com/idaka123/GameStore/assets/88271496/34fafb2a-2512-4217-9e08-05ddb433126b)
 
 
-## Task 6: Create Game (Insert Game).
+## Task 5: Create Game (Insert Game).
 
 ### Frontend 
 
