@@ -21,7 +21,7 @@ So that I can quickly find specific games in the game management page.
    - If not, then execute this query into the database:
   > "SELECT * FROM Games"
 3. On the receipt of URL containing `game/getById`, check whether the query string contains the `id` parameter
-   - If there is, then execute this query into the database:
+  - If there is, then execute this query into the database:
   >SELECT * FROM Games WHERE id = ?
    - If there is not, return a response with status `200` and `{ message: 'Server Error' }`
 ### Acceptance Criteria
