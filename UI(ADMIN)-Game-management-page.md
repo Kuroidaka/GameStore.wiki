@@ -16,14 +16,14 @@ So that I can quickly find specific games in the game management page.
 ### Backend
 1. The URL request will contain either `game/get` or `game/getById` or `getByName`
 2. On receipt of the URL containing `game/get`, check whether the query string contains the parameter `limit`. 
-   -If there is the `limit` parameter, then execute this query into the database:
+   - If there is the `limit` parameter, then execute this query into the database:
   > "Select * from Games limit ?"
-   -If not, then execute this query into the database:
+   - If not, then execute this query into the database:
   > "SELECT * FROM Games"
 3. On the receipt of URL containing `game/getById`, check whether the query string contains the `id` parameter
-   -If there is, then execute this query into the database:
+   - If there is, then execute this query into the database:
   >SELECT * FROM Games WHERE id = ?
-   -If there is not, return a response with status `200` and `{ message: 'Server Error' }`
+   - If there is not, return a response with status `200` and `{ message: 'Server Error' }`
 ### Acceptance Criteria
 * The search bar should allow users to enter search queries.
 * The search functionality should filter and display games based on the search queries.
