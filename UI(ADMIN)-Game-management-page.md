@@ -34,8 +34,8 @@ The Game List Management Page consists of the following components:
    2. Action: containing 
       * Filter: get all the games follow specific platform (`'PC', 'PlayStation', 'Xbox', 'Nintendo', 'Mobile', 'VR', 'Other`) 
       * Sort: `('Sort by Name', 'Sort by Date Decs', 'Sort by Date Acs', 'Last Edited')`
-      * Search: Search the game follow it's name [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-2-update-the-search-bar)
-      * Add new Game: Button with color `var(--first-color)` using the Button Component have been setup in source [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-6-create-game-insert-game)
+      * Search: Search the game follow it's name [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-1-update-the-search-bar)
+      * Add new Game: Button with color `var(--first-color)` using the Button Component have been setup in source [...more](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page#task-5-create-game-insert-game)
    3. Game List: Displays the list of games currently stored. It consists of a table with columns for
       - Game Information: 
         * Image 
