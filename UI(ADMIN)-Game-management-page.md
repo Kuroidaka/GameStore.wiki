@@ -14,16 +14,16 @@ I want an improved search bar functionality,
 So that I can quickly find specific games in the game management page.
 ![Screenshot_120](https://github.com/idaka123/GameStore/assets/91709267/06a2fd3f-b86a-4975-8d49-e1c03d3ede86)
 ### Backend
-1. The URL request will contain `game/get` or `game/getById` or `getByName`
+1. The URL request will contain either `game/get` or `game/getById` or `getByName`
 2. On receipt of the URL containing `game/get`, check whether the query string contains the parameter `limit`. 
- _If there is the `limit` parameter, then execute this query into the database:
+   _If there is the `limit` parameter, then execute this query into the database:
   > "Select * from Games limit ?"
- _If not, then execute this query into the database:
+   _If not, then execute this query into the database:
   > "SELECT * FROM Games"
 3. On the receipt of URL containing `game/getById`, check whether the query string contains the `id` parameter
- _If there is, then execute this query into the database:
+   _If there is, then execute this query into the database:
   >SELECT * FROM Games WHERE id = ?
- _If there is not, return a response with status `200` and `{ message: 'Server Error' }`
+   _If there is not, return a response with status `200` and `{ message: 'Server Error' }`
 ### Acceptance Criteria
 * The search bar should allow users to enter search queries.
 * The search functionality should filter and display games based on the search queries.
