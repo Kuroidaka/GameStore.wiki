@@ -24,8 +24,8 @@ So that I can quickly find specific games in the game management page.
    - If there is, then execute this query into the database:
      >SELECT * FROM Games WHERE id = ?
    - If there is not, return a response with status `404` and `{ message: 'The Game not found' }`
-4. On receipt of the URL containing `game/getByName`, chẹc whether the query string contains the parameter `name`
-   - If there is, then execute this query into the databse:
+4. On receipt of the URL containing `game/getByName`, check whether the query string contains the parameter `name`
+   - If there is, then execute this query into the database:
      > SELECT * FROM Games WHERE game_name = ?
    - If there is not, return a response with status `404` and `{ message: 'The Game not found' }`
 ### Acceptance Criteria
