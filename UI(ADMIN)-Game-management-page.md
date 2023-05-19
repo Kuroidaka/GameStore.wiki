@@ -24,6 +24,10 @@ So that I can quickly find specific games in the game management page.
    - If there is, then execute this query into the database:
      >SELECT * FROM Games WHERE id = ?
    - If there is not, return a response with status `200` and `{ message: 'Server Error' }`
+4. On receipt of the URL containing `game/getByName`, chẹc whether the query string contains the parameter `name`
+   - If there is, then execute this query into the databse:
+     > SELECT * FROM Games WHERE game_name = ?
+   - If there is not, return a response with status `200` and `{ message: 'Server Error' }`
 ### Acceptance Criteria
 * The search bar should allow users to enter search queries.
 * The search functionality should filter and display games based on the search queries.
