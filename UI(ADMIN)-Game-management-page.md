@@ -16,7 +16,7 @@ So that I can quickly find specific games in the game management page.
 ### Backend
 1. The URL request will contain either `game/get` or `game/getById` or `getByName`
 2. On receipt of the URL containing `game/get`, check whether the query string contains the parameter `limit`. 
-   - If there is the `limit` parameter, then execute this query into the database:
+  - If there is the `limit` parameter, then execute this query into the database:
   > "Select * from Games limit ?"
    - If not, then execute this query into the database:
   > "SELECT * FROM Games"
