@@ -13,7 +13,8 @@ As an administrator,
 I want an improved search bar functionality,
 So that I can quickly find specific games in the game management page.
 ![Screenshot_120](https://github.com/idaka123/GameStore/assets/91709267/06a2fd3f-b86a-4975-8d49-e1c03d3ede86)
-### Back end
+### Backend
+* The URL request will contain `game/get` or `game/getById` or `getByName`
 ### Acceptance Criteria
 * The search bar should allow users to enter search queries.
 * The search functionality should filter and display games based on the search queries.
