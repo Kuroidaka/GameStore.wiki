@@ -19,6 +19,7 @@ With 2 main part, this function contain search bar and popper to show search res
  * When received response with 
      > Status 200, the popper will render the list search result attach with the data response`(gameName, gameImg)`
      > Status 404, the popper will render the message `Game Not Found`
+
  * When user click into the game at popper, that game's data will be store at redux store as a caches, for the next time when user click into the search input, the popper will automatically show the history game that user clicked
  
 ### Backend
