@@ -14,6 +14,8 @@ With 2 main part, this function contain search bar and popper to show search res
 
 1. Search bar: no need to limit the text length, Make sure the length input is not cause the breaking layout
  * Every time user input, there are a debounce function to wait about .5s to call the api(if the user continuously input text the function will keep waiting til .5s without received any new input value) then call the API `game/getByName` and wait for the response
+
+2. Search result popper: the popper show the list game data from API response
  * When received response with 
      > Status 200, the popper will render the list search result attach with the data response`(gameName, gameImg)`
      > Status 404, the popper will render the message `Game Not Found`
