@@ -5,7 +5,20 @@
 As an administrator,
 I want an improved search bar functionality,
 So that I can quickly find specific games in the game management page.
+
+### Frontend 
+
 ![Screenshot_120](https://github.com/idaka123/GameStore/assets/91709267/06a2fd3f-b86a-4975-8d49-e1c03d3ede86)
+
+With 2 main part, this function contain search bar and popper to show search result
+
+1. Search bar: no need to limit the text length, Make sure the length input is not cause the breaking layout
+ * Every time user input, there are a debounce function to wait about .5s to call the api(if the user continuously input text the function will keep waiting til .5s without received any new input value) then call the API `game/getByName` and wait for the response
+ * When received response with 
+     > Status 200, the popper will render the list search result attach with the data response`(gameName, gameImg)`
+     > Status 404, the popper will render the message `Game Not Found`
+ * When user click into the game at popper, that game's data will be store at redux store as a caches, for the next time when user click into the search input, the popper will automatically show the history game that user clicked
+ 
 ### Backend
 1. The URL request will contain either `game/get` or `game/getById` or `getByName`
 2. On receipt of the URL containing `game/get`, check whether the query string contains the parameter `limit`. 
