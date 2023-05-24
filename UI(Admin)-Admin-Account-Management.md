@@ -1,4 +1,4 @@
-## changePassword
+## Change Password
 
 This function is responsible for changing the password of an admin user. It expects a request object (`req`) and a response object (`res`). The function performs the following steps:
 
