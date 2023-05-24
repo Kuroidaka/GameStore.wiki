@@ -90,6 +90,14 @@
 * Build an admin profile page where admins can modify their account information (name, username, password).
 * Implement validation and security measures, such as password hashing and strength requirements.
 
+### Update password for admin account
+* Function to change the password of an admin user. 
+* Retrieves the current password hash
+* compares it with the provided current password
+* Updates the password in the database with the new hashed password.
+* Returns success or error responses based on the outcome.
+
+
 # Order bookings:
 
 * Design an admin booking form that allows admins to create new order bookings for renting games.
