@@ -28,3 +28,5 @@ The customer section of the game rental store is dedicated to providing a seamle
 5. [About us](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#about-us)
 
 6. [Cart](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#cart)
+
+7. Wishlist
