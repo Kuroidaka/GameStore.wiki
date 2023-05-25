@@ -354,4 +354,9 @@
 * Implement the functionality for users to save their cart for future reference.
 * Provide options for users to sign in or create an account to save the cart across different devices.
 
+# [Wish List](https://github.com/idaka123/GameStore/wiki/(Customer)-Wish-List-page)
+
+* Adding a Game to the Wishlist: Users can add games to their wishlist by providing the gameId. The code checks if the user has a wishlist and either creates a new wishlist or adds the game to the existing wishlist. If the game is already in the wishlist, an error response is returned.
+
+* Removing a Game from the Wishlist: Users can remove games from their wishlist by providing the gameId. The code checks if the user has a wishlist and removes the game from the wishlist if it exists. If the game is not found in the wishlist, an error response is returned.
 
