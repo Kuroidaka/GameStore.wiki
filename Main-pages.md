@@ -29,4 +29,4 @@ The customer section of the game rental store is dedicated to providing a seamle
 
 6. [Cart](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#cart)
 
-7. Wishlist
+7. [WishList](https://github.com/idaka123/GameStore/wiki/Customer-Funciton#wish-list)
