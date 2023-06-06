@@ -61,3 +61,43 @@ This function handles the rejection of an order. It expects a request object (`r
 The `order` object containing the `booking`, `accept`, and `reject` functions is exported from the module using `module.exports`.
 
 **Note:** Please make sure to configure the `DB` module properly and ensure that the necessary database tables and environment variables are set up according to your application's requirements.
+
+
+# Order Management Module
+
+The Order Management module provides functionality for managing orders, including retrieving order lists, getting order details, and editing orders.
+
+## Functions
+
+### `getListOrder(req, res)`
+
+Retrieves a list of orders.
+
+Parameters:
+- `req`: The request object.
+- `res`: The response object.
+
+### `getOrderDetail(req, res)`
+
+Retrieves the details of a specific order.
+
+Parameters:
+- `req`: The request object.
+- `res`: The response object.
+
+### `editOrder(req, res)`
+
+Edits the details of a specific order.
+
+Parameters:
+- `req`: The request object.
+- `res`: The response object.
+
+## Usage
+
+To use the Order Management module in your project:
+
+1. Import the necessary modules and dependencies:
+   ```javascript
+   const DB = require('../../config/database');
+   const order = require('./order');
