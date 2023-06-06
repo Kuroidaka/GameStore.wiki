@@ -62,79 +62,36 @@ The `order` object containing the `booking`, `accept`, and `reject` functions is
 
 **Note:** Please make sure to configure the `DB` module properly and ensure that the necessary database tables and environment variables are set up according to your application's requirements.
 
+Certainly! Here's a detailed description of each function in the provided code:
 
-# Order Management Module
+1. `getListOrder(req, res)`: This function retrieves a list of orders from the server.
 
-The Order Management module provides functionality for managing orders, including retrieving order lists, getting order details, and editing orders.
+   - It first establishes a database connection using `DB.getConnection()`.
+   - It defines a SQL query to select the necessary order information from the `QueueBookings` table, joining it with the `Admins` and `Users` tables.
+   - It executes the query using `connection.query()` and stores the result in `orderInfo`.
+   - If `orderInfo` is not empty, it sends a success response with the order information as a JSON object. Otherwise, it sends a 404 error response indicating that no orders were found.
+   - If an error occurs during the process, it sends a 500 error response indicating a server error.
 
-## Functions
+2. `getOrderDetail(req, res)`: This function retrieves the details of a specific order from the server.
 
-### `getListOrder(req, res)`
+   - It extracts the `orderId` from the query parameters using `req.query.orderId`.
+   - It establishes a database connection using `DB.getConnection()`.
+   - It defines a SQL query to select the necessary order details from the `QueueBookings`, `BookingItems`, `Games`, `Admins`, and `Users` tables, joining them based on the foreign key relationships.
+   - It executes the query using `connection.query()` and stores the result in `orderDetail`.
+   - If `orderDetail` is not empty, it sends a success response with the order details as a JSON object. Otherwise, it sends a 404 error response indicating that the order was not found.
+   - If an error occurs during the process, it sends a 500 error response indicating a server error.
 
-Retrieves a lCertainly! Here's the provided code converted into a GitHub Wiki page using GitHub-flavored Markdown syntax:
+3. `editOrder(req, res)`: This function edits the details of a specific order on the server.
 
-```markdown
-# Order Management Module
+   - It extracts the `orderId` from the query parameters using `req.query.orderId`.
+   - It retrieves the updated order details from the request body as a JSON object using `req.body`.
+   - It establishes a database connection using `DB.getConnection()`.
+   - It begins a transaction using `connection.beginTransaction()` to ensure data consistency.
+   - It generates an SQL update query dynamically by iterating over the keys of the `json` object and constructing the SET clause for the query.
+   - It executes the update query using `connection.query()`.
+   - It commits the transaction using `connection.commit()`.
+   - Depending on the value of `queue_status` in the query parameters, it calls the `accept()` or `reject()` function from the `order` module to perform further actions.
+   - Finally, it sends a success response with a JSON message indicating that the order has been successfully updated.
+   - If an error occurs during the process, it rolls back the transaction using `connection.rollback()`, and if an error occurs during the rollback, it sends a 500 error response indicating a server error.
 
-The Order Management module provides functionality for managing orders, including retrieving order lists, getting order details, and editing orders.
-
-## Functions
-
-### `getListOrder(req, res)`
-
-Retrieves a list of orders from the server.
-
-Parameters:
-- `req`: The request object.
-- `res`: The response object.
-
-### `getOrderDetail(req, res)`
-
-Retrieves the details of a specific order from the server.
-
-Parameters:
-- `req`: The request object.
-- `res`: The response object.
-
-### `editOrder(req, res)`
-
-Edits the details of a specific order on the server.
-
-Parameters:
-- `req`: The request object.
-- `res`: The response object.
-
-## Usage
-
-To use the Order Management module in your project:
-
-1. Import the necessary modules and dependencies:
-
-   ```javascript
-   const DB = require('../../config/database');
-   const order = require('./order');
-   ```
-
-2. Use the module's functions as needed. Example usage:
-
-   ```javascript
-   // Get the list of orders
-   order.getListOrder(req, res);
-
-   // Get the details of an order
-   order.getOrderDetail(req, res);
-
-   // Edit an order
-   order.editOrder(req, res);
-   ```
-
-## Contributing
-
-Contributions to the Order Management module are welcome. If you encounter any issues or have suggestions for improvement, please submit a pull request or open an issue on the GitHub repository.
-
-## License
-
-This module is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to use and modify it according to your needs.
-```
-
-You can copy and paste this markdown code into your GitHub Wiki page, and it will be rendered as a formatted documentation page.
+These functions provide the necessary functionality to manage orders, including retrieving order lists, getting order details, and editing orders.
