@@ -129,11 +129,4 @@ To use the Image Management module in your project:
    image.deleteAll(req, res);
    ```
 
-## Contributing
-
-Contributions to the Image Management module are welcome. If you encounter any issues or have suggestions for improvement, please submit a pull request or open an issue on the GitHub repository.
-
-## License
-
-This module is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to use and modify it according to your needs.
 ```
