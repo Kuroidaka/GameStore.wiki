@@ -1,5 +1,3 @@
-Sure! Here's an example of a GitHub Wiki page using GitHub-flavored Markdown syntax:
-
 ```markdown
 ## Image Management Module
 
@@ -57,9 +55,85 @@ image.deleteAll(req, res);
 
 Contributions to the Image Management module are welcome. If you encounter any issues or have suggestions for improvement, please submit a pull request or open an issue on the GitHub repository.
 
-### License
+```
+
+```markdown
+# Image Management Module
+
+The Image Management module provides functionality for uploading, retrieving, and deleting image files on the server.
+
+## Functions
+
+### `upload(req, res)`
+
+Uploads an image file to the server.
+
+Parameters:
+- `req`: The request object.
+- `res`: The response object.
+
+### `get(req, res)`
+
+Retrieves a specific image file from the server.
+
+Parameters:
+- `req`: The request object.
+- `res`: The response object.
+
+### `delete(req, res)`
+
+Deletes a specific image file from the server.
+
+Parameters:
+- `req`: The request object.
+- `res`: The response object.
+
+### `deleteAll(req, res)`
+
+Deletes all image files from the server.
+
+Parameters:
+- `req`: The request object.
+- `res`: The response object.
+
+## Usage
+
+To use the Image Management module in your project:
+
+1. Install the required dependencies:
+   ```
+   npm install fs path mime-types
+   ```
+
+2. Import the necessary modules:
+   ```javascript
+   const DB = require('../../config/database');
+   const fs = require('fs');
+   const { promises: fsPromises } = require('fs');
+   const path = require('path');
+   const mime = require('mime-types');
+   ```
+
+3. Use the module's functions as needed. Example usage:
+   ```javascript
+   // Upload an image
+   image.upload(req, res);
+
+   // Retrieve an image
+   image.get(req, res);
+
+   // Delete an image
+   image.delete(req, res);
+
+   // Delete all images
+   image.deleteAll(req, res);
+   ```
+
+## Contributing
+
+Contributions to the Image Management module are welcome. If you encounter any issues or have suggestions for improvement, please submit a pull request or open an issue on the GitHub repository.
+
+## License
 
 This module is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to use and modify it according to your needs.
 ```
-
-You can customize this template by replacing the module-specific details with your own module's information.
