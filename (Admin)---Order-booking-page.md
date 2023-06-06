@@ -62,7 +62,7 @@ The `order` object containing the `booking`, `accept`, and `reject` functions is
 
 **Note:** Please make sure to configure the `DB` module properly and ensure that the necessary database tables and environment variables are set up according to your application's requirements.
 
-Certainly! Here's a detailed description of each function in the provided code:
+
 
 1. `getListOrder(req, res)`: This function retrieves a list of orders from the server.
 
