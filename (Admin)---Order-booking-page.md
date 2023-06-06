@@ -71,7 +71,18 @@ The Order Management module provides functionality for managing orders, includin
 
 ### `getListOrder(req, res)`
 
-Retrieves a list of orders.
+Retrieves a lCertainly! Here's the provided code converted into a GitHub Wiki page using GitHub-flavored Markdown syntax:
+
+```markdown
+# Order Management Module
+
+The Order Management module provides functionality for managing orders, including retrieving order lists, getting order details, and editing orders.
+
+## Functions
+
+### `getListOrder(req, res)`
+
+Retrieves a list of orders from the server.
 
 Parameters:
 - `req`: The request object.
@@ -79,7 +90,7 @@ Parameters:
 
 ### `getOrderDetail(req, res)`
 
-Retrieves the details of a specific order.
+Retrieves the details of a specific order from the server.
 
 Parameters:
 - `req`: The request object.
@@ -87,7 +98,7 @@ Parameters:
 
 ### `editOrder(req, res)`
 
-Edits the details of a specific order.
+Edits the details of a specific order on the server.
 
 Parameters:
 - `req`: The request object.
@@ -98,6 +109,32 @@ Parameters:
 To use the Order Management module in your project:
 
 1. Import the necessary modules and dependencies:
+
    ```javascript
    const DB = require('../../config/database');
    const order = require('./order');
+   ```
+
+2. Use the module's functions as needed. Example usage:
+
+   ```javascript
+   // Get the list of orders
+   order.getListOrder(req, res);
+
+   // Get the details of an order
+   order.getOrderDetail(req, res);
+
+   // Edit an order
+   order.editOrder(req, res);
+   ```
+
+## Contributing
+
+Contributions to the Order Management module are welcome. If you encounter any issues or have suggestions for improvement, please submit a pull request or open an issue on the GitHub repository.
+
+## License
+
+This module is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to use and modify it according to your needs.
+```
+
+You can copy and paste this markdown code into your GitHub Wiki page, and it will be rendered as a formatted documentation page.
