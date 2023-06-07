@@ -144,6 +144,9 @@
 * Customize target audience
 
 
+###[File Management](https://github.com/idaka123/GameStore/wiki/File-management)
+
+Utilize for image file path storage on database, and stream image
 
 
 
