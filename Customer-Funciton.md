@@ -6,7 +6,7 @@
 
 * Implement password reset functionality by providing a "Forgot Password" link or button. When clicked, users should be prompted to enter their registered email address. Send a password reset email to the user with a unique link. Upon clicking the link, users should be directed to a password reset form where they can set a new password.
 
-# PDP (Product Detail Page):
+# [PDP (Product Detail Page):](https://github.com/idaka123/GameStore/wiki/(Customer)PDP-(Product-Detail-Page))
 
 ### Display
 
