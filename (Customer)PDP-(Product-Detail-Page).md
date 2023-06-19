@@ -30,10 +30,10 @@ This function add game to cart.
 
 A slider component for displaying game images.
 
-1. Click on the left or right side to go to the previous or next photo
+1. Click on the left or right side to go to the previous or next photo.
 
 #### `Back to Store`
 
 A callback function to open a game page.
 
-1. Click on 'Store' to callback 'Home'
+1. Click on 'Store' to callback 'Home Page'.
