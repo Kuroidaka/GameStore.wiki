@@ -1,4 +1,4 @@
-##PDP (Product Detail Page) Functions
+## PDP (Product Detail Page) Functions
 
 This module contains functions that give detailed information about the product. It includes the function of introducing the game, some images of the game, the release date and the price of the game.
 
