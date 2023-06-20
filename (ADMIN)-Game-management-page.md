@@ -1,4 +1,5 @@
 # As an administrator of the game store web app, I want to update the game management page UI, so that I can efficiently manage the game products.
+![image](https://github.com/idaka123/GameStore/assets/75541791/86bcf5bb-5ee7-45a2-8316-b14976beac88)
 
 
 ## Task 1: Update the search bar
