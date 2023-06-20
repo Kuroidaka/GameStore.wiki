@@ -138,6 +138,9 @@ Upon opening the Game List Management Page, the existing list of games will be d
 ## Task 4: Edit game lists.
 
 ### Frontend 
+![image](https://github.com/idaka123/GameStore/assets/75541791/798a19a7-91e6-4cc8-b9bb-e0c382d1c743)
+
+Having two main sections game revenue and game details
 
 1. Editing the game information follow the steps below:
    * Click the edit icon at the end of each game row 
