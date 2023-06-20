@@ -254,7 +254,7 @@
 
 * Regularly review and update the About Us page to reflect any changes or new team members in your organization.
 
-# Home page 
+# [Home page](https://github.com/idaka123/GameStore/wiki/(Customer)-Home-Page) 
 
 ### Promotional Banners or Sliders:
 
