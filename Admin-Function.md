@@ -98,7 +98,7 @@
 * Returns success or error responses based on the outcome.
 
 
-# Order bookings:
+# [Order Bookings](https://github.com/idaka123/GameStore/wiki/(ADMIN)-Order-Page)
 
 * Design an admin booking form that allows admins to create new order bookings for renting games.
 * Implement validation checks and availability verification before confirming the booking.
