@@ -1,4 +1,4 @@
-#Frontend
+# Frontend
 
 ### Order management page:
 ![image](https://github.com/idaka123/GameStore/assets/75541791/3ec21c6b-67c0-400b-bdfb-e7ca3ee1ffd3)
