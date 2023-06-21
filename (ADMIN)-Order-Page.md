@@ -134,6 +134,7 @@ The `CreateOrder` component represents a page for creating a new order. It provi
 The main purpose of the `CreateOrder` component is to allow users to create new orders by selecting games and providing customer information. Here's a breakdown of its main functionalities:
 
 - Customer Information: Users can input the customer's phone number, display name, email, address, rental duration, and note. The component retrieves customer details if the phone number already exists, or creates a new customer if it doesn't.
+> with the `find` button user can auto fill the customer info by find the exist phone number then if the customer with the input phone number was found, data input will be filled by that customer information
 
 - Game Search: The component includes a search bar that allows users to search for games by name. It displays search results in a dropdown list, showing game names and prices. Users can select games from the search results to add them to the order.
 
