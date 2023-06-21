@@ -140,7 +140,10 @@ The main purpose of the `CreateOrder` component is to allow users to create new 
 
 - Game Search: The component includes a search bar that allows users to search for games by name. It displays search results in a dropdown list, showing game names and prices. Users can select games from the search results to add them to the order.
 
-- Order List: The component displays the selected games in an order list. Each item in the list includes the game's image, name, developer, and price. Users can remove games from the order list.
+- Order List: The component displays the selected games in an order list. Each item in the list includes the game's image, name, developer, and price. Users can remove games from the order list. 
+> Each game can be exit once on the current order list, if user try to add the same game that exit on the current cart- order list then the alert will show with message `The Game have already in cart`
+<img width="748" alt="image" src="https://github.com/idaka123/GameStore/assets/75541791/a6ea69b3-7503-4d04-8288-18993f4232ae">
+
 
 - Submit Order: Users can submit the order by clicking the "Submit" button. The component validates the input data and sends a request to the server to create the order.
 
