@@ -101,6 +101,7 @@
 # [Order Bookings](https://github.com/idaka123/GameStore/wiki/(ADMIN)-Order-Page)
 
 * Design an admin booking form that allows admins to create new order bookings for renting games.
+* Adjusting the order status or information such as `start-date`, `end-date`, `address`, `phone number`, status contain the list below `[waiting, done, decline]`
 * Implement validation checks and availability verification before confirming the booking.
 
 # Customer Account Management:
