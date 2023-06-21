@@ -64,7 +64,7 @@ The Game List Management Page consists of the following components:
         * Description: get data from description column from database in Game table
         * CreateDate
         * ModifyDate
-        * Setting button: Click on this button it will show up a new modal for editing the selected game
+        * Setting button: Click on this button it will show up a new page for editing the selected game and review the revenue of that game
 ![image](https://github.com/idaka123/GameStore/assets/75541791/591ec4df-7843-4cbb-a3e0-b80c5b62787a)
 
      - Revenue for game:
