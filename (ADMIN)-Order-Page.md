@@ -98,11 +98,7 @@ The Order Management System module is released under the [MIT License](https://o
 
 The Order Management System module is developed using JavaScript and utilizes the functionality provided by the `DB` module for database operations.
 
-### Authors
 
-- [Your Name](https://github.com/your-username)
-
-Please make sure to update the author list if you make any contributions.
 
 ### References
 
