@@ -242,3 +242,69 @@ Having two main sections game revenue and game details
      > Response `status(200)` with data `{ msg : 'Game created successfully' }`  
 
      > incase the server is down response `status(500)` with error data 
+
+
+
+
+## Task 6:Game Detail.
+
+### Frontend 
+# Game Detail Page
+
+The `GameDetail` component represents a page for displaying and editing the details of a game. It provides information about the game, including images, recent orders, and various input fields for editing the game's details. This document provides an overview of the main purpose and usage instructions for the `GameDetail` component.
+
+## Purpose
+
+The main purpose of the `GameDetail` component is to display and edit the details of a game. Here's a breakdown of its main functionalities:
+
+- Game Information: The component displays information about the game, such as its name, developer, price, genres, and description. Users can edit these details using input fields.
+
+- Game Images: The component displays the primary image of the game, along with additional images in a horizontal list. Users can add or remove images by selecting files. Existing images can also be removed.
+
+- Recent Orders: The component displays a table of recent orders related to the game, including customer details, rental dates, and prices.
+
+- Validation and Submission: The component validates changes to the game details and image uploads. Users can save the changes by clicking the "Save" button, which triggers the submission process.
+
+## Usage
+
+To integrate the `GameDetail` component into your development process, follow these steps:
+
+1. Import Dependencies: Make sure to import the necessary dependencies, such as React, styled-components, and other custom components or services used within the `GameDetail` component.
+
+2. Set Up Component State: Define the necessary state variables using the `useState` hook. These variables will hold the game details, image data, recent orders, and other related data.
+
+3. Fetch Game Details: Use the `useEffect` hook to fetch the game details and other necessary data when the component mounts. This can be done by calling relevant service functions and setting the retrieved data to the component state.
+
+4. Handle Input Changes: Implement event handlers to handle changes in the input fields. These handlers should update the corresponding state variables accordingly.
+
+5. Manage Game Images: Implement functionality to handle image uploads and removals. Set up an event handler for the file input, which triggers when new files are selected. Store the selected files in the component state and display them as additional images. Implement an event handler for removing images, which updates the state and removes the corresponding images from the UI.
+
+6. Display Recent Orders: Use the `order` state variable to populate the table of recent orders. Map through the `order` array and render each order as a row in the table.
+
+7. Validate Changes: Use the `useEffect` hook to monitor changes in the game details and image uploads. Implement a validation logic to check if any changes have been made and set the `valid` state variable accordingly. This variable determines the availability of the "Save" button.
+
+8. Submit Changes: Implement an event handler for the "Save" button. This handler should trigger the submission process, which can include sending requests to update the game details and image uploads to the server.
+
+9. Render the `GameDetail` Component: Place the `GameDetail` component within your application, ensuring that the necessary props and context providers are connected. Customize additional styling as needed.
+
+## Example
+
+Below is an example usage of the `GameDetail` component within a React application:
+
+```jsx
+import React from 'react';
+import styled from 'styled-components/macro';
+import GameDetail from '~/path/to/GameDetail';
+
+const GameDetailPage = () => {
+  return (
+    <Container>
+      {/* Render other components or elements */}
+      <GameDetail />
+    </Container>
+  );
+};
+
+export default GameDetailPage;
+```
+### Backend
