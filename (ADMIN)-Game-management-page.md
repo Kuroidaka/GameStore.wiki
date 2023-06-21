@@ -1,5 +1,5 @@
 # As an administrator of the game store web app, I want to update the game management page UI, so that I can efficiently manage the game products.
-![image](https://github.com/idaka123/GameStore/assets/75541791/86bcf5bb-5ee7-45a2-8316-b14976beac88)
+
 
 
 ## Task 1: Update the search bar
@@ -44,7 +44,10 @@ With 2 main part, this function contain search bar and popper to show search res
 ## Task 2: Update the game list
 
 ### Frontend
+* Template
   ![image](https://github.com/idaka123/GameStore/assets/75541791/aee58405-7f56-4676-accd-e8d84e4f1ac5)
+* currently
+  ![image](https://github.com/idaka123/GameStore/assets/75541791/86bcf5bb-5ee7-45a2-8316-b14976beac88)
   
 The Game List Management Page consists of the following components:
    1. Header Title: `Game Management`
