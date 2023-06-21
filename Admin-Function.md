@@ -56,7 +56,7 @@
 * Create a reporting module that generates revenue reports in different formats (PDF, CSV, etc.).
 * Provide options for admins to export revenue data in a downloadable format.
 
-# [Game Management:](https://github.com/idaka123/GameStore/wiki/UI(ADMIN)-Game-management-page)
+# [Game Management:](https://github.com/idaka123/GameStore/wiki/(ADMIN)-Game-management-page)
 
 ### Modify game status, quantity, name, and details:
 
