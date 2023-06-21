@@ -5,12 +5,12 @@ The Image Management module provides functionality for uploading, retrieving, an
 
 ### Usage
 
-To use the Image Management module in your project, follow these steps:
+To use the Image Management module, follow these steps:
 
 1. Install the required dependencies:
 
    ```shell
-   npm install fs path mime-types
+   npm install fs path mime-types multer
    ```
 
 2. Import the necessary modules:
