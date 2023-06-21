@@ -67,9 +67,10 @@ The Game List Management Page consists of the following components:
         * Setting button: Click on this button it will show up a new page for editing the selected game and review the revenue of that game
 ![image](https://github.com/idaka123/GameStore/assets/75541791/591ec4df-7843-4cbb-a3e0-b80c5b62787a)
 
-     - Revenue for game:
-        * Monthly:
-        * Daily:
+     - Revenue for game follow the order that contain the game selected with 3 type of status:
+        + WAITING : the order is waiting for accept or reject
+        + DONE: the order is in renting progress
+        + DECLINE: the order was reject
      
      - Price and stock
 
