@@ -1,3 +1,5 @@
+#Frontend
+
 ### Order management page:
 ![image](https://github.com/idaka123/GameStore/assets/75541791/3ec21c6b-67c0-400b-bdfb-e7ca3ee1ffd3)
 
@@ -182,7 +184,8 @@ export default OrderPage;
 
 ```
 
-Backend:
+# Backend:
+
 ## Order Management System
 
 The Order Management System is a JavaScript module that provides functionality for handling order bookings and management. It includes methods for booking orders, accepting and rejecting orders, retrieving order lists and details, editing orders, and retrieving orders associated with specific game IDs.
