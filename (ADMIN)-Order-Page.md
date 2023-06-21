@@ -52,6 +52,73 @@ const OrderPage = () => {
 
 ```
 ![image](https://github.com/idaka123/GameStore/assets/75541791/fe023695-b45b-4ef2-9271-8a156c64bad7)
+
+# Order Detail Modal
+
+The `OrderDetail` component represents a modal that provides detailed information about a specific order. It allows users to view and update order details such as status, rental dates, customer information, and a list of products associated with the order. This document provides an overview of the main purpose and usage instructions for the `OrderDetail` component.
+
+## Purpose
+
+The main purpose of the `OrderDetail` component is to offer a user-friendly interface for managing and updating order information. Here's a breakdown of its main functionalities:
+
+- Status Selection: Users can select the status of the order using a toggle switch. The component retrieves the current status from the `modal` prop and allows users to modify it.
+
+- Rental Dates: The component displays the start and end dates of the order as calendar inputs. Users can modify the dates by selecting new values from the calendars.
+
+- Customer Information: The component provides inputs for updating the customer's phone number and address associated with the order.
+
+- Product List: The component retrieves a list of products associated with the order and displays them using the `OrderList` component from the `primereact/orderlist` library. Each product item includes an image, game name, developer, and price.
+
+- Update and Cancel Buttons: Users can click the "Update" button to save any modifications made to the order details. Clicking the "Cancel" button closes the modal without applying any changes.
+
+## Usage
+
+To integrate the `OrderDetail` component into your development process, follow these steps:
+
+1. Set up Modal Interaction: Create a modal feature object that includes `open` and `close` methods. These methods should manage the visibility of the order detail modal and be connected to appropriate UI elements.
+
+2. Customize Component Data: Pass the necessary data to the `OrderDetail` component through the `modal` prop. The `modal` object should include the current order data to be displayed and modified.
+
+3. Handle Data Updates: Implement the necessary logic to handle user input and update the order data. Connect input fields to appropriate event handlers to capture user changes.
+
+4. Render the `OrderDetail` Component: Place the `OrderDetail` component within your application, ensuring that the necessary props are connected. Customize additional styling as needed.
+
+## Example
+
+Below is an example usage of the `OrderDetail` component within a React application:
+
+```jsx
+import React, { useState } from 'react';
+import Modal from '~/component/template/Modal.template';
+import OrderDetail from '~/path/to/OrderDetail';
+
+const OrderPage = () => {
+  const [modal, setModal] = useState({ state: false, data: null });
+
+  const modalFeature = {
+    open: (orderData) => {
+      setModal({ state: true, data: orderData });
+    },
+    close: () => {
+      setModal({ state: false, data: null });
+    },
+  };
+
+  // Define your order data
+
+  return (
+    <>
+      {/* Render your order list */}
+      {/* Connect a button or UI element to the modalFeature.open method to display the order detail modal */}
+      {/* Pass the necessary order data to the modal using the modalFeature.open method */}
+      
+      <Modal modal={modal} feature={modalFeature} title='Order Detail'>
+        <OrderDetail modal={modal} feature={modalFeature} />
+      </Modal>
+    </>
+  );
+};
+
 ![image](https://github.com/idaka123/GameStore/assets/75541791/b964d38b-f1dd-49ee-b279-2e4ca13b369b)
 
 
