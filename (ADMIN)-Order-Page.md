@@ -123,7 +123,64 @@ const OrderPage = () => {
 ![image](https://github.com/idaka123/GameStore/assets/75541791/b964d38b-f1dd-49ee-b279-2e4ca13b369b)
 
 
+# Create Order Page
 
+The `CreateOrder` component represents a page for creating a new order. It provides a form for inputting customer information, a search bar for finding games, and a list for displaying the selected games in the order. This document provides an overview of the main purpose and usage instructions for the `CreateOrder` component.
+
+## Purpose
+
+The main purpose of the `CreateOrder` component is to allow users to create new orders by selecting games and providing customer information. Here's a breakdown of its main functionalities:
+
+- Customer Information: Users can input the customer's phone number, display name, email, address, rental duration, and note. The component retrieves customer details if the phone number already exists, or creates a new customer if it doesn't.
+
+- Game Search: The component includes a search bar that allows users to search for games by name. It displays search results in a dropdown list, showing game names and prices. Users can select games from the search results to add them to the order.
+
+- Order List: The component displays the selected games in an order list. Each item in the list includes the game's image, name, developer, and price. Users can remove games from the order list.
+
+- Submit Order: Users can submit the order by clicking the "Submit" button. The component validates the input data and sends a request to the server to create the order.
+
+## Usage
+
+To integrate the `CreateOrder` component into your development process, follow these steps:
+
+1. Set up Game Order Context: Create a context using the `createContext` function and assign it to the `GameOrderContext` variable. This context will be used to share game order data and related functions between components.
+
+2. Set up Game Order Provider: Wrap the `CreateOrder` component with the `GameOrderContext.Provider` component. Pass the necessary context value to the `value` prop.
+
+3. Customize Component Data: Customize the component by setting the necessary initial state values and handling input data changes.
+
+4. Implement Game Search: Connect the search bar functionality to a search feature object. This object should include a `searchResult` state and a `setSearchResult` function to store and update the search results.
+
+5. Implement Game Order Management: Connect the order list functionality to a game order feature object. This object should include a `gameOrder` state and a `setGameOrder` function to manage the selected games in the order.
+
+6. Handle Form Submission: Implement the necessary logic to handle form submission. Connect the submit button to an event handler function that validates the input data, updates customer information if needed, creates a new customer if necessary, and sends a request to the server to create the order.
+
+7. Render the `CreateOrder` Component: Place the `CreateOrder` component within your application, ensuring that the necessary props and context providers are connected. Customize additional styling as needed.
+
+## Example
+
+Below is an example usage of the `CreateOrder` component within a React application:
+
+```jsx
+import React from 'react';
+import styled from 'styled-components/macro';
+import { GameOrderContext } from '~/path/to/GameOrderContext';
+import CreateOrder from '~/path/to/CreateOrder';
+
+const OrderPage = () => {
+  return (
+    <GameOrderContext.Provider value={/* Provide necessary context value */}>
+      <Container>
+        {/* Render other components or elements */}
+        <CreateOrder />
+      </Container>
+    </GameOrderContext.Provider>
+  );
+};
+
+export default OrderPage;
+
+```
 
 Backend:
 ## Order Management System
