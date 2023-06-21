@@ -1,5 +1,5 @@
 
-# [Authenticate](https://github.com/idaka123/GameStore/wiki/UI(Admin)-Authentication-Page)
+# [Authenticate](https://github.com/idaka123/GameStore/wiki/(Admin)-Authentication-Page)
 
 ### User Interface:
    * Design a login form where admin users can enter their credentials (username and password).
