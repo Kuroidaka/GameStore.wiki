@@ -28,9 +28,18 @@ The unban user feature allows administrators to lift a ban on a previously banne
 
 ### Endpoint
 
-
-
-
 UnBan(POST): http://localhost:8000/customer/un-ban?id=1 
 
+
+
+#### Request Parameters
+
+- `id:adminID` (required): The ID of the admin who is performing the unban action.
+- `userID` (required): The ID of the user to be unbanned.
+
+#### Response
+
+- 200 OK: The user was successfully unbanned.
+- 404 Not Found: The user is not currently banned.
+- 500 Server Error: An error occurred on the server.
 
