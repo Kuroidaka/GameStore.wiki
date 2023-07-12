@@ -1,4 +1,7 @@
 
+
+# [Ban Feature](https://github.com/idaka123/GameStore/wiki/Ban-Feature)
+
 # [Authenticate](https://github.com/idaka123/GameStore/wiki/(Admin)-Authentication-Page)
 
 ### User Interface:
