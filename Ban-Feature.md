@@ -121,3 +121,68 @@ module.exports = router;
 ```
 
 In this example, the `checkBannedUser` middleware is applied to the `/protected-route` endpoint, ensuring that only non-banned users (except for admins) can access it. If the user is an admin, the request proceeds to the route handler. If the user is banned, a response with status code 401 and the message `'Account is banned'` is returned.
+
+# `service` Module
+
+The `service` module contains two asynchronous functions: `isAdmin` and `isBanned`. These functions interact with a database using the `DB` object from the `./config/database` module.
+
+## Usage
+
+To use the `service` module, follow the example below:
+
+```javascript
+const DB = require('./config/database');
+const service = require('./service');
+```
+
+## Functions
+
+### `isAdmin(username)`
+
+The `isAdmin` function checks if a user with the given `username` is an administrator. It performs the following actions:
+
+1. Executes a database query using the `DB.query` method to select all rows from the "Admins" table where the `username` matches the provided value.
+
+2. Destructures the first row from the query result into the `checkAdmin` variable.
+
+3. If `checkAdmin` contains at least one row (i.e., `checkAdmin.length >= 1`), it returns an object with the property `valid` set to `true`, indicating that the user is an admin.
+
+4. If `checkAdmin` is empty, it returns an object with the property `valid` set to `false`, indicating that the user is not an admin.
+
+### `isBanned(userID)`
+
+The `isBanned` function checks if a user with the given `userID` is banned. It performs the following actions:
+
+1. Executes a database query using the `DB.query` method to select all rows from the "banned_users" table where the `user_id` matches the provided value.
+
+2. Destructures the first row from the query result into the `checkBan` variable.
+
+3. If `checkBan` contains at least one row (i.e., `checkBan.length >= 1`), it returns an object with the property `banned` set to `true`, indicating that the user is banned.
+
+4. If `checkBan` is empty, it returns an object with the property `banned` set to `false`, indicating that the user is not banned.
+
+## Export
+
+The `service` module exports an object containing the `isAdmin` and `isBanned` functions.
+
+Example usage:
+
+```javascript
+const { isAdmin, isBanned } = require('./service');
+
+// Use the functions as needed
+const checkAdminStatus = async (username) => {
+  const { valid } = await isAdmin(username);
+  console.log(`User ${username} is admin: ${valid}`);
+};
+
+const checkBannedStatus = async (userID) => {
+  const { banned } = await isBanned(userID);
+  console.log(`User ${userID} is banned: ${banned}`);
+};
+
+checkAdminStatus('admin123');
+checkBannedStatus(123);
+```
+
+In the example above, the `isAdmin` function is used to check if the user with the username 'admin123' is an admin, and the `isBanned` function is used to check if the user with the ID 123 is banned. The results are logged to the console.
