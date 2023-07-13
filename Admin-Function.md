@@ -1,4 +1,5 @@
 
+# [Discount] ()
 
 # [Ban Feature](https://github.com/idaka123/GameStore/wiki/Ban-Feature)
 
