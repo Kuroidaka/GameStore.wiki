@@ -1,5 +1,4 @@
-
-# [Discount] (https://github.com/idaka123/GameStore/wiki/(Admin)-Discount-Code)
+# [Discount](https://github.com/idaka123/GameStore/wiki/(Admin)-Discount-Code)
 
 # [Ban Feature](https://github.com/idaka123/GameStore/wiki/Ban-Feature)
 
