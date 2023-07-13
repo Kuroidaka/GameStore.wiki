@@ -1,12 +1,12 @@
 The Admin Customer Account Management page is a section of the front-end interface that provides administrators with the ability to manage customer accounts. This wiki page provides detailed information about the various features and functionalities available on this page.
 
-# Account Listing
+## Account Listing
 The Account Listing section displays a list of customer accounts along with essential details such as username, email address, and account status. Administrators can easily navigate through the list to view and manage individual accounts.
 
-# Account Details
+## Account Details
 By clicking on an account in the Account Listing, administrators can access the Account Details page, which provides a comprehensive overview of a specific customer account. This page displays detailed information about the account, including personal details, account activity, and preferences.
 
-# Account Editing
+## Account Editing
 The Account Editing feature allows administrators to modify customer account details as needed. Administrators can update information such as the username, email address, profile picture, and contact details. Additionally, administrators may have the option to update account preferences, privacy settings, and adjust account privileges.
 
 # Edit User Page
