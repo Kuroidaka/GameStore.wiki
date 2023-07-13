@@ -1,19 +1,19 @@
 # Profile picture
-As an admin of the system, I want to be able to change or choose my profile picture so that I can personalize my account and have my desired image displayed across the platform.
+* User story: As an admin of the system, I want to be able to change or choose my profile picture so that I can personalize my account and have my desired image displayed across the platform.
 
-Acceptance Criteria:
+* Acceptance Criteria:
 
-The admin should be able to access the profile settings page.
-On the profile settings page, there should be an option to change or choose a profile picture.
-When selecting the "Change Picture" option, the admin should be presented with a dialog or a separate page to manage their profile picture.
-The admin should be able to upload a new image file from their device as their profile picture.
-The system should validate the uploaded image file to ensure it meets the specified criteria (e.g., file format, size limitations).
-Alternatively, the admin should also have the option to choose a pre-existing image from a library of available pictures provided by the system.
-Upon selecting or uploading a new profile picture, the system should display a preview of the chosen picture before confirming the change.
-The admin should be able to confirm the profile picture change and save the updated profile information.
-The system should update the admin's profile picture across all relevant sections and pages of the platform.
-In case the admin decides not to change their profile picture, they should have the option to cancel the process and revert to their previous profile picture.
-Any errors or issues encountered during the profile picture change process should be handled gracefully, displaying clear error messages to the admin.
+> The admin should be able to access the profile settings page.
+> On the profile settings page, there should be an option to change or choose a profile picture.
+> When selecting the "Change Picture" option, the admin should be presented with a dialog or a separate page to manage their profile picture.
+>The admin should be able to upload a new image file from their device as their profile picture.
+>The system should validate the uploaded image file to ensure it meets the specified criteria (e.g., file format, size limitations).
+>Alternatively, the admin should also have the option to choose a pre-existing image from a library of available pictures provided by the system.
+>Upon selecting or uploading a new profile picture, the system should display a preview of the chosen picture before confirming the change.
+>The admin should be able to confirm the profile picture change and save the updated profile information.
+>The system should update the admin's profile picture across all relevant sections and pages of the platform.
+>In case the admin decides not to change their profile picture, they should have the option to cancel the process and revert to their previous profile picture.
+>Any errors or issues encountered during the profile picture change process should be handled gracefully, displaying clear error messages to the admin.
 # Contact Information
 As an admin of the system, I want to be able to share my contact information with customers so that they can reach out to me if they have any questions, concerns, or require assistance. I need the ability to provide options such as email address, phone number, and social media handles for communication.
 
