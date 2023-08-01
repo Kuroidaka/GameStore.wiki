@@ -6,8 +6,12 @@ Welcome to the GameStore wiki!
 * [Technology](https://github.com/idaka123/GameStore/wiki/Technology)
 * [UI Template](https://github.com/idaka123/GameStore/wiki/UI)
 
-Phạm Doãn Cảnh (21520642): Fullstack, Tester
+Phạm Doãn Cảnh (21520642): Fullstack, Tester, Scrum master
+
 Trần Thanh Sơn(2152557): DBA, Frontend
+
 Dương Huy Hoàng (21522087): Backend
+
 Nguyễn Vũ Hoàng Long (21520058): Frontend
+
 We are a team from Introduction to Software Engineering-SE104.N27.CLC class belongs to the University of Information Technology. About our project, that is a web game store for anyone want to rent game to plays on PS4 or PS5 to
