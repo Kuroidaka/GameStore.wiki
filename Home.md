@@ -14,4 +14,4 @@ Dương Huy Hoàng (21522087): Backend
 
 Nguyễn Vũ Hoàng Long (21520058): Frontend
 
-About our project, that is a web game store for anyone want to rent game to plays on PS4 or PS5 to
+About this project, that is system web for game store for anyone want to rent game to plays on PS4 or PS5 or PC
